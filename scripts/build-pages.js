@@ -471,7 +471,7 @@ function headCommon({ title, description, canonical, jsonLd }) {
     <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
   </noscript>
-  <link rel="stylesheet" href="/css/style.css?v=20261230b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261230c" />
   <link rel="preload" href="/css/tabler-icons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet';" />
   <noscript><link rel="stylesheet" href="/css/tabler-icons.min.css" /></noscript>
 
@@ -587,9 +587,34 @@ function footerCommon() {
         </div>
       </div>
 
-      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/75">
+      <div class="mt-8 pt-6 border-t border-white/15">
+        <h2 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Our Websites</h2>
+        <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
+          <li>
+            <a href="https://www.edyoucate.in/" target="_blank" rel="noopener noreferrer"
+              class="block rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-3 text-white font-semibold transition-colors">
+              NIOS Open Schooling <span class="block text-xs text-white/70 font-normal mt-0.5">www.edyoucate.in</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://online.edyoucate.in/"
+              class="block rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-3 text-white font-semibold transition-colors">
+              Online &amp; Distance Education <span class="block text-xs text-white/70 font-normal mt-0.5">online.edyoucate.in</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://blog.edyoucate.in/" target="_blank" rel="noopener noreferrer"
+              class="block rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-3 text-white font-semibold transition-colors">
+              Education &amp; Career Guidance Blog <span class="block text-xs text-white/70 font-normal mt-0.5">blog.edyoucate.in</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-white/15 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/75">
         <p>© 2026 edYOUcate. Independent Education Consultancy (not a degree-awarding university).</p>
-        <div class="flex items-center gap-4">
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="/privacy-policy/" class="underline hover:text-white">Privacy Policy</a>
           <button type="button" data-open-consent class="underline hover:text-white cursor-pointer">Cookie Preferences</button>
           <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">UGC-DEB Portal</a>
         </div>
@@ -992,4 +1017,160 @@ fs.writeFileSync(
   "utf8"
 );
 
-console.log(`Generated ${PROGRAMMES.length} programme pages + 2 listing pages.`);
+function buildPrivacyPolicyPage() {
+  const canonical = "https://online.edyoucate.in/privacy-policy/";
+  const title = "Privacy Policy & Terms | edYOUcate Online & Distance Education";
+  const description =
+    "Read the Privacy Policy for online.edyoucate.in covering enquiry form data, phone and WhatsApp communication, cookies, consent controls and third-party analytics.";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${canonical}#webpage`,
+        url: canonical,
+        name: title,
+        description,
+        isPartOf: { "@id": "https://online.edyoucate.in/#website" },
+        breadcrumb: { "@id": `${canonical}#breadcrumb` },
+        inLanguage: "en-IN"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${canonical}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://online.edyoucate.in/" },
+          { "@type": "ListItem", position: 2, name: "Privacy Policy", item: canonical }
+        ]
+      }
+    ]
+  };
+
+  return `${headCommon({ title, description, canonical, jsonLd })}
+
+<body class="text-brand-text antialiased bg-brand-light" data-service="privacy_policy" data-service-category="legal_information">
+${navbarCommon()}
+
+  <main id="main-content">
+    <section class="bg-[#171731] text-white py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto">
+        <nav aria-label="Breadcrumb" class="mb-5">
+          <ol class="flex flex-wrap items-center gap-2 text-xs text-white/75">
+            <li><a href="/" class="hover:text-white underline">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li class="text-white font-semibold" aria-current="page">Privacy Policy</li>
+          </ol>
+        </nav>
+
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3.5 py-1.5 rounded-full text-xs font-bold mb-4">
+          <span>Privacy &amp; Data Protection · Draft Pending Legal Review</span>
+        </div>
+
+        <h1 class="font-poppins text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">
+          Privacy Policy &amp; Terms of Use
+        </h1>
+        <p class="text-white/85 text-base lg:text-lg leading-relaxed">
+          Last updated: December 30, 2026 &bull; Applies to <strong>online.edyoucate.in</strong>
+        </p>
+      </div>
+    </section>
+
+    <section class="py-14 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto space-y-8">
+        <article class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 space-y-4">
+          <h2 class="font-poppins text-2xl font-bold text-brand-dark">1. Information We Collect &amp; How It Is Used</h2>
+          <p class="text-sm text-brand-muted leading-relaxed">
+            edYOUcate &ndash; A Great Place For Education respects your privacy. You can browse informational pages on <strong>online.edyoucate.in</strong> without submitting personal contact details. Personal information is collected only when you voluntarily complete our online and distance degree counselling form or contact us directly via phone, WhatsApp, or email.
+          </p>
+          <ul class="list-disc pl-5 space-y-2.5 text-sm text-brand-muted leading-relaxed">
+            <li>
+              <strong>Enquiry Form Details:</strong> When you submit our counselling form, we collect your name, WhatsApp/phone number, current education or employment status, preferred Surat counselling location, study mode preference (Regular, Distance, or Online), and programme interest solely to provide academic counselling and compare university options.
+            </li>
+            <li>
+              <strong>Secure POST Submission &amp; Consent:</strong> The enquiry form requires your explicit unchecked-by-default consent before submission and transmits form fields inside a secure <strong>POST</strong> request body (never appended as URL query parameters). Submitted student names, phone numbers, and academic details are not shared with analytics tags or written to application logs.
+            </li>
+            <li>
+              <strong>Phone &amp; WhatsApp Communication:</strong> With your consent, our counsellors may contact you by voice call or WhatsApp on <a href="tel:08866230077" class="text-brand-red underline font-semibold">08866230077</a> (Ghod Dod Road) or <a href="tel:08866230088" class="text-brand-red underline font-semibold">08866230088</a> (Kamrej) regarding online/ODL degree eligibility, UGC-DEB verification steps, university documentation, and fee information. When direct CRM webhook forwarding is unavailable, the form assists with a pre-filled WhatsApp handoff initiated by you.
+            </li>
+            <li>
+              <strong>Students Under 18:</strong> If you are under 18 years of age, please review programme options and submit consultation enquiries together with a parent or legal guardian.
+            </li>
+          </ul>
+        </article>
+
+        <article id="cookies" class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 space-y-4">
+          <h2 class="font-poppins text-2xl font-bold text-brand-dark">2. Cookies, Consent Controls &amp; Third-Party Integrations</h2>
+          <p class="text-sm text-brand-muted leading-relaxed">
+            We use essential browser storage (<code>edyoucate_consent_v1</code>) solely to remember your privacy choices. Optional analytics and marketing scripts remain gated until you grant consent via Google Consent Mode v2 controls:
+          </p>
+          <ul class="list-disc pl-5 space-y-2.5 text-sm text-brand-muted leading-relaxed">
+            <li>
+              <strong>Tag Management &amp; Analytics:</strong> Google Tag Manager (<code>GTM-5XBBPXMT</code>), Google Analytics 4, and Microsoft Clarity (<code>zm8w6g5chq</code>) may run subject to your Analytics cookie preference to measure anonymised site usage and aggregated navigation or enquiry-intent counts (such as page views, form errors, and button clicks without personal identifiers).
+            </li>
+            <li>
+              <strong>Marketing Measurement:</strong> Meta Pixel (<code>402878592104160</code>) is loaded only when Marketing cookies are accepted.
+            </li>
+            <li>
+              <strong>Media &amp; External Assets:</strong> Counselling overview videos use privacy-enhanced YouTube click-to-play previews (<code>youtube-nocookie.com</code>) that connect only when you choose to play the video. Live blog previews fetch public article summaries from <code>blog.edyoucate.in</code>. Typography styles load via Google Fonts.
+            </li>
+            <li>
+              <strong>Managing or Withdrawing Consent:</strong> You can accept all cookies, choose essential cookies only, customise preferences, or withdraw previously granted consent at any time using the <button type="button" data-open-consent class="text-brand-red font-semibold underline cursor-pointer">Cookie Preferences</button> button in the footer.
+            </li>
+          </ul>
+        </article>
+
+        <article id="rights" class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 space-y-4">
+          <h2 class="font-poppins text-2xl font-bold text-brand-dark">3. Data Sharing, Retention &amp; Your Choices</h2>
+          <ul class="list-disc pl-5 space-y-2.5 text-sm text-brand-muted leading-relaxed">
+            <li>
+              <strong>No Third-Party Lead Brokerage:</strong> We do not sell student contact details or personal enquiry submissions to third-party marketing lists. Information shared with our counsellors is used for admission guidance and application support at your request.
+            </li>
+            <li>
+              <strong>Data Retention (Subject to Management Confirmation):</strong> Enquiry records received via official office WhatsApp, phone, or configured CRM channels are retained only as long as reasonably necessary to respond to your counselling request and maintain admission support records, subject to formal retention schedules approved by edYOUcate management.
+            </li>
+            <li>
+              <strong>Access, Correction &amp; Deletion:</strong> To review, update, or request deletion of contact information you shared with us, email <a href="mailto:info@edyoucate.in" class="text-brand-red underline font-semibold">info@edyoucate.in</a> or contact our Surat Head Office.
+            </li>
+          </ul>
+        </article>
+
+        <article id="terms" class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 space-y-4">
+          <h2 class="font-poppins text-2xl font-bold text-brand-dark">4. Independent Consultancy Disclosure &amp; Terms</h2>
+          <p class="text-sm text-brand-muted leading-relaxed">
+            edYOUcate is an <strong>independent education consultancy</strong> operating in Surat and Kamrej, Gujarat. We are not a degree-awarding university, statutory regulator, or government body.
+          </p>
+          <ul class="list-disc pl-5 space-y-2.5 text-sm text-brand-muted leading-relaxed">
+            <li>
+              <strong>University Authority &amp; UGC-DEB Verification:</strong> Admissions, curriculum rules, examinations, results, and degree awards are governed solely by the admitting university. Always verify university entitlement, exact programme title, mode (Online or ODL), and valid academic session directly on <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-brand-red underline font-semibold">https://deb.ugc.ac.in/</a>.
+            </li>
+            <li>
+              <strong>Fees &amp; Refunds:</strong> Tuition, registration, and examination fees are determined by each admitting university, and fee refunds are governed strictly by the admitting university&rsquo;s refund rules and applicable <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer" class="text-brand-red underline font-semibold">UGC</a> policies. Any optional consultancy terms or fees, if applicable, are communicated clearly in writing prior to engagement.
+            </li>
+            <li>
+              <strong>No Guaranteed Outcomes:</strong> We provide structured information and application support; we do not guarantee university admission, examination outcomes, or job placements.
+            </li>
+          </ul>
+        </article>
+
+        <article id="contact-privacy" class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 space-y-3">
+          <h2 class="font-poppins text-2xl font-bold text-brand-dark">5. Contact &amp; Office Details</h2>
+          <p class="text-sm text-brand-muted"><strong>Operating Hours:</strong> Monday &ndash; Saturday, 10:30 AM &ndash; 6:00 PM IST (Sunday Closed)</p>
+          <p class="text-sm text-brand-muted"><strong>Surat Head Office:</strong> C-1 Purnima Society, Near Kotak House, Ghod Dod Road, Surat &ndash; 395007 &bull; <a href="tel:08866230077" class="text-brand-red underline font-semibold">08866230077</a></p>
+          <p class="text-sm text-brand-muted"><strong>Kamrej Branch Office:</strong> 441, 4th Floor Kashi Plaza, Kamrej Char Rasta, Kamrej, Surat &ndash; 394180 &bull; <a href="tel:08866230088" class="text-brand-red underline font-semibold">08866230088</a></p>
+          <p class="text-sm text-brand-muted"><strong>Email:</strong> <a href="mailto:info@edyoucate.in" class="text-brand-red underline font-semibold">info@edyoucate.in</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+${footerCommon()}`;
+}
+
+fs.mkdirSync(path.join(ROOT, "privacy-policy"), { recursive: true });
+fs.writeFileSync(
+  path.join(ROOT, "privacy-policy", "index.html"),
+  buildPrivacyPolicyPage(),
+  "utf8"
+);
+
+console.log(`Generated ${PROGRAMMES.length} programme pages + 2 listing pages + privacy policy page.`);

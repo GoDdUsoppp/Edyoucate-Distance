@@ -5,6 +5,7 @@ module.exports = {
     "./ug-programmes/**/*.html",
     "./pg-programmes/**/*.html",
     "./online-*/**/*.html",
+    "./privacy-policy/**/*.html",
     "./js/**/*.js"
   ],
   theme: {

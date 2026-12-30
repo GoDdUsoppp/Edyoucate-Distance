@@ -507,7 +507,7 @@ function navbarCommon() {
           <a href="/#contact">Contact</a>
         </div>
         <div class="hidden lg:flex items-center gap-4">
-          <a href="/#degree-finder"
+          <a href="/#faq-form"
             class="bg-brand-red text-white px-5 py-2.5 rounded-full font-bold hover:bg-brand-redHover transition-colors flex items-center gap-2 text-sm shadow-md">
             Find Programme <span aria-hidden="true">↗</span>
           </a>
@@ -530,7 +530,7 @@ function navbarCommon() {
           <a href="/online-bba/" class="hover:text-[#E50000]">Online BBA</a>
           <a href="/online-bca/" class="hover:text-[#E50000]">Online BCA</a>
           <a href="/online-bcom/" class="hover:text-[#E50000]">Online B.Com</a>
-          <a href="/#degree-finder"
+          <a href="/#faq-form"
             class="mt-2 text-center w-full bg-[#E50000] text-white py-3 rounded-xl font-semibold">
             Find the Right Programme →
           </a>
@@ -724,7 +724,7 @@ ${navbarCommon()}
         </p>
 
         <div class="flex flex-wrap gap-3.5">
-          <a href="/#degree-finder"
+          <a href="/#faq-form"
             class="bg-[#E50000] hover:bg-[#C70000] text-white font-bold px-6 py-3.5 rounded-full text-sm inline-flex items-center gap-2 transition-colors">
             <i class="ti ti-search" aria-hidden="true"></i>
             <span>Find the Right Programme</span>
@@ -920,7 +920,7 @@ ${navbarCommon()}
         <h1 class="font-poppins text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">${h1}</h1>
         <p class="text-white/85 text-base lg:text-lg max-w-3xl leading-relaxed mb-6">${intro}</p>
         <div class="flex flex-wrap gap-3">
-          <a href="/#degree-finder"
+          <a href="/#faq-form"
             class="bg-[#E50000] hover:bg-[#C70000] text-white font-bold px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
             Find the Right Programme
           </a>

@@ -8,6 +8,7 @@ const OUTPUT_FILE = path.join(ROOT_DIR, "sitemap.xml");
 const IGNORED_DIRS = new Set([
   ".git",
   ".vscode",
+  "api",
   "node_modules",
   "css",
   "js",

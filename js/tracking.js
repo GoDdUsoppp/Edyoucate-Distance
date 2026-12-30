@@ -138,4 +138,24 @@
       }
     });
   });
+
+  var seenCspKeys = {};
+  document.addEventListener("securitypolicyviolation", function (ev) {
+    var blocked = ev.blockedURI || "inline";
+    if (blocked.indexOf("http") === 0) {
+      try {
+        blocked = new URL(blocked).origin;
+      } catch (e) {}
+    }
+    var directive = ev.effectiveDirective || ev.violatedDirective || "unknown";
+    var key = directive + "|" + blocked;
+    if (seenCspKeys[key]) return;
+    seenCspKeys[key] = true;
+
+    pushEvent("csp_violation", {
+      effective_directive: directive,
+      blocked_origin: blocked.slice(0, 120),
+      disposition: ev.disposition || "report",
+    });
+  });
 })();

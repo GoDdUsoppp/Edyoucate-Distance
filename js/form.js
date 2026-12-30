@@ -556,48 +556,6 @@ function setFieldInvalid(el, invalid) {
   el.classList.toggle("border-[#c81e1e]", invalid);
 }
 
-function escapeCsvCell(val) {
-  const str = String(val || "").replace(/"/g, '""');
-  return `"${str}"`;
-}
-
-function downloadEnquiryCsv(data) {
-  const headers = [
-    "Submitted At",
-    "Student Name",
-    "Phone",
-    "Status",
-    "Preferred Branch",
-    "Study Mode",
-    "Education Level",
-    "Stream",
-    "Programme",
-    "Source Page",
-  ];
-  const row = [
-    new Date().toISOString(),
-    data.name,
-    data.phone,
-    data.status,
-    data.branchLabel,
-    data.modeText,
-    data.levelText,
-    data.streamText,
-    data.courseText,
-    window.location.pathname,
-  ];
-  const csv = headers.map(escapeCsvCell).join(",") + "\r\n" + row.map(escapeCsvCell).join(",") + "\r\n";
-  const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "edyoucate-counselling-enquiry.csv";
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-}
-
 async function submitNewCtaForm(event) {
   if (event && typeof event.preventDefault === "function") {
     event.preventDefault();
@@ -664,12 +622,14 @@ async function submitNewCtaForm(event) {
     ? branchSelect.options[branchSelect.selectedIndex].text
     : "Ghod Dod Road, Surat";
 
+  const config = window.EDYOUCATE_FORM_CONFIG || { endpoint: "", crmMode: "whatsapp_handoff" };
   const signature = [selectedMode, levelText, courseText, branchVal, num.slice(-4)].join("|");
   const now = Date.now();
   if (isSubmitting || (signature === lastSubmittedSignature && now - lastSubmittedAt < 8000)) {
     if (errorMsg) {
-      errorMsg.textContent =
-        "Your enquiry was just submitted. Please wait a moment before sending again, or call 08866230077.";
+      errorMsg.textContent = config.endpoint
+        ? "Your enquiry was just sent. Please wait a moment before submitting again, or call 08866230077."
+        : "WhatsApp handoff was just opened for these details. Please wait a moment before trying again, or call 08866230077.";
       errorMsg.classList.remove("hidden");
     }
     return;
@@ -678,10 +638,8 @@ async function submitNewCtaForm(event) {
   isSubmitting = true;
   if (submitBtn) {
     submitBtn.disabled = true;
-    submitBtn.textContent = "Submitting enquiry...";
+    submitBtn.textContent = config.endpoint ? "Submitting enquiry..." : "Opening WhatsApp...";
   }
-
-  const config = window.EDYOUCATE_FORM_CONFIG || { endpoint: "", crmMode: "whatsapp_handoff" };
   const targetWaNumber = branchVal === "kamrej" ? "918866230088" : "918866230077";
   const message =
     "Hi, I am " +
@@ -723,8 +681,17 @@ async function submitNewCtaForm(event) {
         }),
       });
 
-      if (!response.ok) {
-        throw new Error("Server returned HTTP " + response.status);
+      const result = await response.json().catch(() => null);
+      const leadAccepted = Boolean(
+        response.ok &&
+          result &&
+          (result.accepted === true ||
+            result.leadAccepted === true ||
+            result.status === "accepted")
+      );
+
+      if (!leadAccepted) {
+        throw new Error((result && result.message) || "Lead acceptance not confirmed");
       }
 
       lastSubmittedSignature = signature;
@@ -732,19 +699,28 @@ async function submitNewCtaForm(event) {
 
       if (window.edyoucateTrack) {
         window.edyoucateTrack.generateLead({
+          leadAccepted: true,
           service: "counselling_enquiry",
           studyMode: selectedMode,
           branch: branchVal,
           level: levelText,
         });
+        if (result.appointmentConfirmed === true) {
+          window.edyoucateTrack.bookCounselling({
+            appointmentConfirmed: true,
+            service: "counselling_appointment",
+            branch: branchVal,
+            studyMode: selectedMode,
+          });
+        }
       }
 
       if (successBox) {
         successBox.innerHTML =
-          '<p class="font-bold text-emerald-900 text-xs">Enquiry received! Our counsellor will contact you shortly.</p>' +
+          '<p class="font-bold text-emerald-900 text-xs">Enquiry accepted. Our counsellor will contact you shortly.</p>' +
           '<p class="text-[11px] text-emerald-800 mt-1">Need immediate help? Call <a href="tel:08866230077" class="underline font-semibold">08866230077</a> or <a href="' +
           waUrl +
-          '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">continue on WhatsApp</a>.</p>';
+          '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">open WhatsApp</a>.</p>';
         successBox.classList.remove("hidden");
       }
     } else {
@@ -754,10 +730,6 @@ async function submitNewCtaForm(event) {
       window.open(waUrl, "_blank", "noopener,noreferrer");
 
       if (window.edyoucateTrack) {
-        window.edyoucateTrack.bookCounselling("degree_finder_submit", {
-          study_mode: selectedMode,
-          branch: branchVal,
-        });
         window.edyoucateTrack.whatsappClick({
           location: "degree_finder_handoff",
           branch: branchVal,
@@ -767,26 +739,11 @@ async function submitNewCtaForm(event) {
 
       if (successBox) {
         successBox.innerHTML =
-          '<p class="font-bold text-emerald-900 text-xs">WhatsApp counselling handoff opened.</p>' +
-          '<p class="text-[11px] text-emerald-800 mt-1">If WhatsApp did not open, <a href="' +
+          '<p class="font-bold text-emerald-900 text-xs">WhatsApp handoff opened.</p>' +
+          '<p class="text-[11px] text-emerald-800 mt-1">Please send the pre-filled message in WhatsApp to connect with our counsellor (no automated form submission was recorded here). If WhatsApp did not open, <a href="' +
           waUrl +
-          '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">click here to open WhatsApp</a>, call <a href="tel:08866230077" class="underline font-semibold">08866230077</a>, or <button type="button" id="form-csv-download" class="underline font-semibold">save CSV copy</button>.</p>';
+          '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">click here to open WhatsApp</a>, call <a href="tel:08866230077" class="underline font-semibold">08866230077</a>, or email <a href="mailto:info@edyoucate.in" class="underline font-semibold">info@edyoucate.in</a>.</p>';
         successBox.classList.remove("hidden");
-        const csvBtn = document.getElementById("form-csv-download");
-        if (csvBtn) {
-          csvBtn.addEventListener("click", () => {
-            downloadEnquiryCsv({
-              name: nameInput.value.trim(),
-              phone: waInput.value.trim(),
-              status: statusText,
-              branchLabel,
-              modeText,
-              levelText,
-              streamText,
-              courseText,
-            });
-          });
-        }
       }
     }
   } catch (err) {

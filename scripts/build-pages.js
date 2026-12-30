@@ -13,23 +13,25 @@ const PROGRAMMES = [
     serviceId: "online_mba_counselling",
     title: "Online & Distance MBA in Surat | Admission Guidance | edYOUcate",
     description:
-      "Compare Online MBA and ODL MBA admission options in Surat with independent counselling from edYOUcate. Check eligibility, duration, UGC-DEB verification and total costs.",
+      "Compare Online MBA and ODL MBA admission options in Surat with independent counselling from edYOUcate. Check eligibility frameworks, duration, UGC-DEB verification and official fee/refund sources.",
     h1: "Online & Distance MBA Admission Guidance in Surat",
     overview:
-      "An Online MBA or ODL MBA is a postgraduate management degree suited to graduates and working professionals who want to build management, finance, marketing, HR, operations, or analytics skills without leaving their job. edYOUcate helps learners in Surat and Kamrej compare eligible university options, specialisations, and total programme costs before applying.",
-    duration: "2 Years (4 Semesters); maximum completion window varies by university (typically up to 4 years per UGC regulations).",
+      "An Online MBA or Open & Distance Learning (ODL) MBA is a postgraduate management degree suited to graduates and working professionals who want to build management, finance, marketing, HR, operations, or analytics skills without leaving their job. edYOUcate helps learners in Surat and Kamrej compare university options, specialisations, and total programme costs before applying.",
+    duration:
+      "Typically 2 years (4 semesters); maximum completion span is governed by the admitting university and applicable UGC (ODL Programmes and Online Programmes) Regulations, 2020.",
     eligibility:
-      "Bachelor's degree (minimum 3 years) in any discipline from a UGC-recognised university. Universities commonly require 45%–50% aggregate marks (subject to category/work-experience norms).",
-    modes: "Online (live/recorded LMS classes + online proctored or CBT exams) and Open & Distance Learning (ODL — self-learning materials + examination-centre term-end exams).",
+      "Bachelor's degree (minimum 3 years) from a university recognised under UGC norms. Minimum aggregate percentage and any category/work-experience criteria vary by admitting university — confirm exact eligibility in the university's official prospectus.",
+    modes:
+      "Offered in Online mode (digital LMS classes and online proctored or CBT exams) or Open & Distance Learning (ODL — self-learning materials and examination-centre term-end exams), depending on the university's UGC-DEB entitlement for that academic session.",
     assessments:
-      "Typically includes continuous internal assessments (assignments, case quizzes, or projects) plus end-semester examinations conducted either online (for Online mode) or at designated centres (for ODL mode).",
-    universities: [
-      { name: "Manipal University, Jaipur", mode: "Online", note: "Verify current session Online MBA recognition on deb.ugc.ac.in." },
-      { name: "Jain University", mode: "Online", note: "Multiple MBA specialisations; confirm official syllabus and fees." },
-      { name: "Lovely Professional University", mode: "Online & ODL", note: "Compare LMS delivery, exam mode, and semester fees." },
-      { name: "Amity University", mode: "Online", note: "Confirm current intake eligibility and specialisation availability." },
-      { name: "Chandigarh University", mode: "Online & ODL", note: "Verify exact programme & academic session on deb.ugc.ac.in." },
-      { name: "IGNOU", mode: "ODL & Online", note: "Public central open university; check regional centre & exam rules." }
+      "Typically combines continuous internal assessments (assignments, quizzes, or project work) with end-semester examinations administered either online or at designated examination centres per the admitting university's rules.",
+    sampleUniversities: [
+      "Manipal University, Jaipur",
+      "Jain University",
+      "Lovely Professional University",
+      "Amity University",
+      "Chandigarh University",
+      "IGNOU"
     ],
     blogLinks: [
       {
@@ -37,22 +39,26 @@ const PROGRAMMES = [
         url: "https://blog.edyoucate.in/online-mba-admission-guide.html"
       },
       {
-        title: "How to Check UGC Recognition for Online Degrees",
-        url: "https://blog.edyoucate.in/how-to-check-ugc-recognition.html"
+        title: "How to Compare the Total Cost of Online Degree Courses",
+        url: "https://blog.edyoucate.in/compare-online-degree-total-cost.html"
+      },
+      {
+        title: "How to Verify UGC-DEB Recognition Before Admission",
+        url: "https://blog.edyoucate.in/verify-ugc-deb-recognition-online-degree.html"
       }
     ],
     faqs: [
       {
-        q: "Is an Online MBA valid for working professionals in India?",
-        a: "An Online or ODL MBA from a university holding valid UGC-DEB recognition for that specific programme, mode, and academic session is treated as equivalent to a conventional MBA under UGC (ODL Programmes and Online Programmes) Regulations, 2020. Always verify on deb.ugc.ac.in."
+        q: "How can I check if an Online or ODL MBA is recognised?",
+        a: "Verify the university name, exact MBA programme title, approved mode (Online or ODL), and valid academic session directly on the official UGC-DEB portal (https://deb.ugc.ac.in/) before paying fees."
       },
       {
-        q: "Do I need CAT or CMAT for an Online MBA?",
-        a: "Many UGC-DEB recognised Online MBA universities admit candidates based on graduation eligibility without CAT/CMAT, though specific universities or executive tracks may have additional requirements."
+        q: "Are entrance tests like CAT required for Online MBA?",
+        a: "Entrance-test requirements vary by university. Many universities admit learners based on graduation eligibility, while specific institutions or executive tracks may specify additional criteria in their official prospectus."
       },
       {
         q: "Does edYOUcate award the MBA degree?",
-        a: "No. edYOUcate is an independent education consultancy in Surat and Kamrej. The degree is awarded solely by the admitting university."
+        a: "No. edYOUcate is an independent education consultancy in Surat and Kamrej. Admission, examinations, and degree conferral are handled solely by the admitting university."
       }
     ],
     related: ["online-mca", "online-mcom", "online-bba"]
@@ -66,22 +72,24 @@ const PROGRAMMES = [
     serviceId: "online_mca_counselling",
     title: "Online & Distance MCA in Surat | Admission Guidance | edYOUcate",
     description:
-      "Explore Online MCA and distance computer applications degrees in Surat with edYOUcate. Check eligibility, bridge-course rules, duration and UGC-DEB verification.",
+      "Explore Online MCA and distance computer applications degrees in Surat with edYOUcate. Review general eligibility, bridge-course possibilities, duration and UGC-DEB verification sources.",
     h1: "Online & Distance MCA Admission Guidance in Surat",
     overview:
-      "An Online MCA (Master of Computer Applications) is designed for graduates and IT professionals seeking deeper expertise in software development, databases, cloud computing, cybersecurity, or data analytics while continuing work or other commitments.",
-    duration: "2 Years (4 Semesters) under current AICTE/UGC norms; verify maximum duration on the admitting university prospectus.",
+      "An Online or ODL MCA (Master of Computer Applications) is designed for graduates and working technology learners seeking structured postgraduate study in software development, databases, cloud computing, cybersecurity, or data analytics.",
+    duration:
+      "Typically 2 years (4 semesters) under current regulatory norms; confirm total and maximum allowed duration in the admitting university's prospectus.",
     eligibility:
-      "Passed BCA / B.Sc (CS/IT) / B.E. / B.Tech or Bachelor's degree with Mathematics at 10+2 or graduation level. Graduates from non-computing streams may be required by the university to complete a bridge course.",
-    modes: "Primarily offered in Online mode (virtual labs, coding assignments, LMS lectures), with select universities offering ODL MCA subject to UGC-DEB approval.",
+      "Typically requires a recognised BCA, B.Sc (Computer Science / IT), B.E./B.Tech, or a Bachelor's degree with Mathematics at 10+2 or graduation level. Some universities admit non-computing graduates subject to completing a university-prescribed bridge course — always verify with the admitting university.",
+    modes:
+      "Delivered in Online mode (digital LMS, virtual coding labs, and remote/CBT exams) or ODL mode where specifically recognised by UGC-DEB for the current academic session.",
     assessments:
-      "Combines continuous internal evaluation, practical/lab submissions or project work, and end-semester examinations per university assessment rules.",
-    universities: [
-      { name: "Manipal University, Jaipur", mode: "Online", note: "Confirm Mathematics/bridge-course eligibility before applying." },
-      { name: "Jain University", mode: "Online", note: "Verify current intake MCA recognition on deb.ugc.ac.in." },
-      { name: "Lovely Professional University", mode: "Online", note: "Review technical electives and project requirements." },
-      { name: "Amity University", mode: "Online", note: "Check official LMS and exam schedule requirements." },
-      { name: "IGNOU", mode: "ODL", note: "Confirm regional study centre and practical requirements." }
+      "Combines continuous internal evaluation, practical/lab or project submissions, and end-semester examinations governed by the admitting university.",
+    sampleUniversities: [
+      "Manipal University, Jaipur",
+      "Jain University",
+      "Lovely Professional University",
+      "Amity University",
+      "IGNOU"
     ],
     blogLinks: [
       {
@@ -89,18 +97,18 @@ const PROGRAMMES = [
         url: "https://blog.edyoucate.in/online-degree-courses-in-surat.html"
       },
       {
-        title: "How to Check UGC Recognition for Online Degrees",
-        url: "https://blog.edyoucate.in/how-to-check-ugc-recognition.html"
+        title: "How to Verify UGC-DEB Recognition Before Admission",
+        url: "https://blog.edyoucate.in/verify-ugc-deb-recognition-online-degree.html"
       }
     ],
     faqs: [
       {
-        q: "Can a B.Com or BA graduate apply for Online MCA?",
-        a: "Many universities allow non-CS/non-Math graduates to apply for MCA provided they complete a prescribed bridge course, depending on the admitting university's eligibility rules."
+        q: "Can graduates without Mathematics or BCA apply for Online MCA?",
+        a: "Eligibility depends on the admitting university's rules. Several universities allow non-CS or non-Mathematics graduates to enrol if they complete a bridge course specified by the university."
       },
       {
-        q: "How are practicals handled in an Online MCA?",
-        a: "Universities conduct virtual lab assessments, project evaluations, and practical submissions through their digital LMS or designated examination framework."
+        q: "How are practicals conducted in Online MCA?",
+        a: "Universities conduct practical and project evaluations through their online LMS, virtual lab environments, or designated assessment centres according to their academic regulations."
       }
     ],
     related: ["online-bca", "online-mba", "online-mcom"]
@@ -114,41 +122,43 @@ const PROGRAMMES = [
     serviceId: "online_bba_counselling",
     title: "Online & Distance BBA in Surat | Admission Guidance | edYOUcate",
     description:
-      "Explore Online BBA and ODL BBA undergraduate degree options in Surat with independent counselling from edYOUcate. Verify UGC-DEB status, eligibility and fees.",
+      "Explore Online BBA and ODL BBA undergraduate degree options in Surat with independent counselling from edYOUcate. Verify UGC-DEB status, eligibility and official fee sources.",
     h1: "Online & Distance BBA Admission Guidance in Surat",
     overview:
-      "An Online BBA (Bachelor of Business Administration) builds foundational skills in management, accounting, marketing, human resources, and business communication — suited to 12th-pass students, family-business learners, and working youth in Surat and Kamrej.",
-    duration: "3 Years (6 Semesters); check university NEP honours/exit flexibility and maximum completion period.",
+      "An Online or ODL BBA (Bachelor of Business Administration) builds foundational knowledge in business management, accounting, marketing, human resources, and operations — suitable for 12th-pass learners and working youth in Surat and Kamrej.",
+    duration:
+      "Typically 3 years (6 semesters); check whether the admitting university follows NEP-aligned 3-year or 4-year Honours credit options.",
     eligibility:
-      "10+2 (or equivalent, including recognised open schooling boards such as NIOS/GSEB/CBSE) from a recognised board. Minimum percentage criteria depend on the university.",
-    modes: "Available in Online mode (digital LMS + online/CBT exams) and ODL mode (self-learning materials + centre-based exams) at UGC-DEB recognised institutions.",
+      "10+2 (or equivalent qualification from a recognised board) as defined by the admitting university. Minimum mark requirements vary by institution.",
+    modes:
+      "Available in Online mode or ODL mode depending on the university's current-session UGC-DEB recognition.",
     assessments:
-      "Semester-wise internal assignments combined with term-end written or online proctored examinations as specified by the university.",
-    universities: [
-      { name: "Manipal University, Jaipur", mode: "Online", note: "Verify current session BBA recognition on deb.ugc.ac.in." },
-      { name: "Jain University", mode: "Online", note: "Compare specialisations and total semester fee structure." },
-      { name: "Amity University", mode: "Online", note: "Check official BBA curriculum and examination policy." },
-      { name: "Chandigarh University", mode: "Online & ODL", note: "Confirm mode and session approval before registration." },
-      { name: "Lovely Professional University", mode: "Online", note: "Review official prospectus and refund guidelines." }
+      "Semester-wise internal assignments combined with term-end online proctored or centre-based written examinations per university policy.",
+    sampleUniversities: [
+      "Manipal University, Jaipur",
+      "Jain University",
+      "Amity University",
+      "Chandigarh University",
+      "Lovely Professional University"
     ],
     blogLinks: [
       {
-        title: "Distance Education in Surat: A Student's Guide",
-        url: "https://blog.edyoucate.in/distance-education-in-surat.html"
+        title: "Online BBA vs Online BCom: Which Degree Fits Your Career Goals?",
+        url: "https://blog.edyoucate.in/online-bba-vs-online-bcom-guide.html"
       },
       {
-        title: "Online Degree Courses in Surat: How to Choose",
-        url: "https://blog.edyoucate.in/online-degree-courses-in-surat.html"
+        title: "Can You Complete Graduation While Working in Surat?",
+        url: "https://blog.edyoucate.in/graduation-while-working-surat.html"
       }
     ],
     faqs: [
       {
-        q: "Can NIOS 12th pass students apply for Online BBA?",
-        a: "Students who have completed 10+2 from a recognised board such as NIOS, GSEB, or CBSE are generally eligible, subject to the admitting university's minimum marks criteria."
+        q: "Can students from recognised open schooling boards apply for Online BBA?",
+        a: "Students who have passed 10+2 from a recognised board (such as GSEB, CBSE, ICSE, or NIOS) are generally eligible to apply, subject to the admitting university's specific eligibility rules."
       },
       {
-        q: "Is an Online BBA valid for pursuing an MBA later?",
-        a: "Yes, provided the Online or ODL BBA is awarded by a university holding valid UGC-DEB recognition for the relevant academic session."
+        q: "Is an Online BBA accepted for postgraduate study like MBA?",
+        a: "Under UGC (ODL Programmes and Online Programmes) Regulations, 2020, degrees awarded by recognised universities in conformity with UGC norms are treated as equivalent to conventional degrees, subject to admitting institution rules."
       }
     ],
     related: ["online-bcom", "online-bca", "online-mba"]
@@ -162,22 +172,24 @@ const PROGRAMMES = [
     serviceId: "online_bca_counselling",
     title: "Online & Distance BCA in Surat | Admission Guidance | edYOUcate",
     description:
-      "Compare Online BCA and ODL BCA courses in Surat with edYOUcate. Review eligibility, programming curriculum, exam format and UGC-DEB portal verification.",
+      "Compare Online BCA and ODL BCA courses in Surat with edYOUcate. Review stream eligibility, duration, exam format and UGC-DEB portal verification.",
     h1: "Online & Distance BCA Admission Guidance in Surat",
     overview:
-      "An Online BCA (Bachelor of Computer Applications) covers programming fundamentals, database management, web technologies, networking, and software concepts — allowing students and early-career tech learners to earn an undergraduate IT degree flexibly.",
-    duration: "3 Years (6 Semesters), subject to university academic regulations.",
+      "An Online or ODL BCA (Bachelor of Computer Applications) introduces programming, database management, web development, networking, and software fundamentals for students and working professionals seeking an IT-focused undergraduate degree.",
+    duration:
+      "Typically 3 years (6 semesters), subject to the admitting university's academic regulations.",
     eligibility:
-      "10+2 (or equivalent) from a recognised board. Some universities require Mathematics or Computer Applications at 10+2 level, while others admit students from any stream.",
-    modes: "Primarily delivered in Online mode via LMS and virtual labs; select institutions also offer ODL BCA where approved by UGC-DEB.",
+      "10+2 (or equivalent) from a recognised board. Some universities mandate Mathematics or Computer Applications at 10+2 level, while others accept any stream — check each university's official prospectus.",
+    modes:
+      "Delivered in Online mode or ODL mode where recognised by UGC-DEB for the current academic session.",
     assessments:
-      "Includes continuous assignments, practical/project work, and semester-end examinations administered by the university.",
-    universities: [
-      { name: "Manipal University, Jaipur", mode: "Online", note: "Verify Mathematics/stream requirement on official prospectus." },
-      { name: "Lovely Professional University", mode: "Online", note: "Confirm current UGC-DEB recognition on deb.ugc.ac.in." },
-      { name: "Amity University", mode: "Online", note: "Review semester tuition and exam fee breakdown." },
-      { name: "Chandigarh University", mode: "Online", note: "Check Online BCA syllabus and project structure." },
-      { name: "IGNOU", mode: "ODL & Online", note: "Confirm regional centre and practical lab schedules." }
+      "Continuous internal assignments, practical/project submissions, and semester-end examinations administered by the university.",
+    sampleUniversities: [
+      "Manipal University, Jaipur",
+      "Lovely Professional University",
+      "Amity University",
+      "Chandigarh University",
+      "IGNOU"
     ],
     blogLinks: [
       {
@@ -185,18 +197,18 @@ const PROGRAMMES = [
         url: "https://blog.edyoucate.in/online-degree-courses-in-surat.html"
       },
       {
-        title: "How to Check UGC Recognition for Online Degrees",
-        url: "https://blog.edyoucate.in/how-to-check-ugc-recognition.html"
+        title: "How Much Time Do You Need for an Online Degree?",
+        url: "https://blog.edyoucate.in/online-degree-study-time.html"
       }
     ],
     faqs: [
       {
         q: "Can Commerce or Arts 12th-pass students take Online BCA?",
-        a: "Several universities accept 10+2 students from any stream (Commerce, Arts, or Science), though a few require Mathematics at 10+2. edYOUcate helps you verify stream-specific eligibility before applying."
+        a: "Several universities admit 10+2 students from any stream, while a few require Mathematics at 10+2. Confirm stream eligibility on the admitting university's official admission notice before applying."
       },
       {
         q: "Can I pursue MCA after an Online BCA?",
-        a: "Yes, a UGC-DEB recognised Online or ODL BCA meets standard graduation eligibility for MCA and other postgraduate degrees."
+        a: "Yes, provided the BCA is awarded by a university holding valid UGC-DEB recognition for that programme, mode, and academic session, and you satisfy the PG institution's admission criteria."
       }
     ],
     related: ["online-mca", "online-bba", "online-bcom"]
@@ -210,41 +222,43 @@ const PROGRAMMES = [
     serviceId: "online_bcom_counselling",
     title: "Online & Distance B.Com in Surat | Admission Guidance | edYOUcate",
     description:
-      "Compare Online B.Com and distance B.Com degrees in Surat with edYOUcate. Check eligibility, duration, study modes, total fees and UGC-DEB verification.",
+      "Compare Online B.Com and distance B.Com degrees in Surat with edYOUcate. Check eligibility, duration, study modes, total-cost comparison and UGC-DEB verification.",
     h1: "Online & Distance B.Com Admission Guidance in Surat",
     overview:
-      "Online and ODL B.Com (Bachelor of Commerce) programmes cover financial accounting, corporate law, taxation, auditing, economics, and business finance. Ideal for students preparing for CA/CS/CMA, working in accounts/commerce, or managing family businesses in Surat.",
-    duration: "3 Years (6 Semesters); confirm NEP credit structure and maximum validity with the university.",
+      "Online and ODL B.Com (Bachelor of Commerce) programmes cover financial accounting, corporate law, taxation, auditing, economics, and business finance — practical for learners pursuing CA/CS/CMA, working in accounts/commerce, or managing family enterprises in Surat.",
+    duration:
+      "Typically 3 years (6 semesters); confirm NEP structure and maximum duration in the admitting university prospectus.",
     eligibility:
-      "10+2 (or equivalent) from a recognised board. Open to Commerce and non-Commerce streams at most universities.",
-    modes: "Widely offered in both Online mode (digital LMS) and ODL mode (self-learning materials + examination centres).",
+      "10+2 (or equivalent) from a recognised board. Specific stream or percentage requirements depend on the admitting university.",
+    modes:
+      "Offered in Online mode and ODL mode across recognised central, state, and private universities.",
     assessments:
-      "Internal assignments/quizzes and term-end examinations conducted online or at exam centres depending on the chosen mode.",
-    universities: [
-      { name: "Manipal University, Jaipur", mode: "Online", note: "Confirm current session Online B.Com recognition on deb.ugc.ac.in." },
-      { name: "Jain University", mode: "Online", note: "Compare electives such as Accounting & Finance." },
-      { name: "Amity University", mode: "Online", note: "Review official fee schedule and refund terms." },
-      { name: "IGNOU", mode: "ODL & Online", note: "Check regional centre & exam centre availability near Surat." },
-      { name: "Kurukshetra University", mode: "ODL & Online", note: "Verify current session UGC-DEB entitlement." }
+      "Internal assignments/assessments plus term-end examinations conducted online or at examination centres depending on the approved study mode.",
+    sampleUniversities: [
+      "Manipal University, Jaipur",
+      "Jain University",
+      "Amity University",
+      "IGNOU",
+      "Kurukshetra University"
     ],
     blogLinks: [
       {
-        title: "Distance Education in Surat: A Student's Guide",
-        url: "https://blog.edyoucate.in/distance-education-in-surat.html"
+        title: "Online BBA vs Online BCom: Which Degree Fits Your Career Goals?",
+        url: "https://blog.edyoucate.in/online-bba-vs-online-bcom-guide.html"
       },
       {
-        title: "How to Check UGC Recognition for Online Degrees",
-        url: "https://blog.edyoucate.in/how-to-check-ugc-recognition.html"
+        title: "Distance Education in Surat: A Student's Guide",
+        url: "https://blog.edyoucate.in/distance-education-in-surat.html"
       }
     ],
     faqs: [
       {
-        q: "Can I pursue Online or ODL B.Com alongside CA, CS, or a full-time job?",
-        a: "Yes. Both Online and ODL B.Com programmes do not mandate daily campus attendance, making them practical alongside professional exams or employment (verify exam dates to avoid clashes)."
+        q: "Can I pursue Online or ODL B.Com alongside CA, CS, or full-time work?",
+        a: "Yes. Both Online and ODL B.Com programmes do not require daily campus attendance, though you should check semester examination schedules and UGC dual-degree rules if pursuing another academic programme simultaneously."
       },
       {
-        q: "How do I compare total fees for Online B.Com?",
-        a: "Check semester tuition, one-time registration charges, and per-semester examination fees in the university's official prospectus."
+        q: "How should I compare total costs for Online B.Com?",
+        a: "Review semester tuition, one-time registration charges, examination fees, and official refund schedules directly in the admitting university's fee circular."
       }
     ],
     related: ["online-mcom", "online-bba", "online-ba"]
@@ -261,29 +275,35 @@ const PROGRAMMES = [
       "Explore Online BA and ODL BA undergraduate programmes in Surat with edYOUcate. Check subject combinations, eligibility, duration and UGC-DEB recognition.",
     h1: "Online & Distance BA Admission Guidance in Surat",
     overview:
-      "Online and ODL BA (Bachelor of Arts) degrees offer flexible undergraduate study across humanities and social sciences such as English, Economics, Political Science, History, Sociology, Psychology, and Journalism.",
-    duration: "3 Years (6 Semesters), subject to the admitting university's academic regulations.",
+      "Online and ODL BA (Bachelor of Arts) degrees provide flexible undergraduate study across humanities and social sciences such as English, Economics, Political Science, History, Sociology, Psychology, and Public Administration.",
+    duration:
+      "Typically 3 years (6 semesters), subject to the admitting university's academic regulations.",
     eligibility:
-      "10+2 (or equivalent) from a recognised board (CBSE, GSEB, NIOS, or state boards).",
-    modes: "Available in Online mode and ODL mode across recognised central, state, and private universities.",
+      "10+2 (or equivalent) from a recognised board; subject-specific prerequisites vary by university.",
+    modes:
+      "Offered in Online mode or ODL mode depending on the university's UGC-DEB approval for the relevant academic session.",
     assessments:
-      "Term-end examinations combined with continuous internal assignments as defined by the university.",
-    universities: [
-      { name: "IGNOU", mode: "ODL & Online", note: "Wide humanities subject choices; verify regional/exam centre." },
-      { name: "Lovely Professional University", mode: "Online & ODL", note: "Check available subject combinations and fees." },
-      { name: "Amity University", mode: "Online", note: "Verify current session Online BA approval on deb.ugc.ac.in." },
-      { name: "Kurukshetra University", mode: "ODL & Online", note: "Verify current academic session status." }
+      "Term-end examinations combined with continuous internal assignments defined by the admitting university.",
+    sampleUniversities: [
+      "IGNOU",
+      "Lovely Professional University",
+      "Amity University",
+      "Kurukshetra University"
     ],
     blogLinks: [
       {
         title: "Distance Education in Surat: A Student's Guide",
         url: "https://blog.edyoucate.in/distance-education-in-surat.html"
+      },
+      {
+        title: "How to Verify UGC-DEB Recognition Before Admission",
+        url: "https://blog.edyoucate.in/verify-ugc-deb-recognition-online-degree.html"
       }
     ],
     faqs: [
       {
-        q: "Is an Online or ODL BA accepted for UPSC, GPSC, or other competitive exams?",
-        a: "Degrees from UGC-DEB recognised universities are generally accepted for civil service and competitive examinations, subject to the specific recruiting authority's notification."
+        q: "Is an Online or ODL BA accepted for competitive exams like UPSC or GPSC?",
+        a: "Degrees awarded by UGC-DEB recognised universities under UGC regulations are generally accepted as equivalent qualifications, subject to the specific recruiting authority's official notification."
       }
     ],
     related: ["online-ma", "online-bcom", "online-bba"]
@@ -300,29 +320,35 @@ const PROGRAMMES = [
       "Explore Online MA and ODL MA postgraduate programmes in Surat with edYOUcate. Check subject options, eligibility, duration and UGC-DEB recognition checks.",
     h1: "Online & Distance MA Admission Guidance in Surat",
     overview:
-      "Online and ODL MA (Master of Arts) programmes allow graduates to pursue postgraduate specialisation in subjects such as English, Economics, Political Science, Sociology, Psychology, History, or Public Administration while managing work or exam preparation.",
-    duration: "2 Years (4 Semesters) under standard UGC postgraduate norms.",
+      "Online and ODL MA (Master of Arts) programmes allow graduates to pursue postgraduate specialisation in disciplines such as English, Economics, Political Science, Sociology, Psychology, History, or Public Administration alongside work or competitive exam preparation.",
+    duration:
+      "Typically 2 years (4 semesters) under standard UGC postgraduate norms.",
     eligibility:
-      "Bachelor's degree in any discipline from a UGC-recognised university (certain subject specialisations may prefer relevant undergraduate background).",
-    modes: "Offered in Online and ODL modes by eligible universities; verify exact subject and mode on deb.ugc.ac.in.",
+      "Bachelor's degree from a university recognised under UGC norms; specific subject specialisations may require a related undergraduate background or minimum marks per university rules.",
+    modes:
+      "Offered in Online and ODL modes by eligible universities; always confirm the exact MA subject and mode on deb.ugc.ac.in.",
     assessments:
       "Continuous internal assignments and term-end examinations (online proctored or centre-based depending on mode).",
-    universities: [
-      { name: "IGNOU", mode: "ODL & Online", note: "Extensive MA disciplines; verify current session status." },
-      { name: "Lovely Professional University", mode: "Online & ODL", note: "Check available MA subjects and fees." },
-      { name: "Chandigarh University", mode: "Online & ODL", note: "Confirm exact MA subject entitlement on deb.ugc.ac.in." },
-      { name: "Amity University", mode: "Online", note: "Review official syllabus and LMS exam pattern." }
+    sampleUniversities: [
+      "IGNOU",
+      "Lovely Professional University",
+      "Chandigarh University",
+      "Amity University"
     ],
     blogLinks: [
       {
-        title: "How to Check UGC Recognition for Online Degrees",
-        url: "https://blog.edyoucate.in/how-to-check-ugc-recognition.html"
+        title: "How to Verify UGC-DEB Recognition Before Admission",
+        url: "https://blog.edyoucate.in/verify-ugc-deb-recognition-online-degree.html"
+      },
+      {
+        title: "What to Ask a Distance Education Consultant Before Enrolling",
+        url: "https://blog.edyoucate.in/distance-education-consultant-checklist.html"
       }
     ],
     faqs: [
       {
         q: "Can a Commerce or Science graduate pursue an Online MA?",
-        a: "Most universities permit graduates from any recognised stream to enrol in MA programmes such as English, History, Political Science, or Public Administration, subject to university rules."
+        a: "Many universities permit graduates from any recognised stream to apply for MA subjects such as English, History, Political Science, or Public Administration, subject to the admitting university's eligibility rules."
       }
     ],
     related: ["online-ba", "online-mcom", "online-mba"]
@@ -339,20 +365,26 @@ const PROGRAMMES = [
       "Compare Online M.Com and ODL M.Com postgraduate commerce degrees in Surat with edYOUcate. Check eligibility, duration, study modes and UGC-DEB verification.",
     h1: "Online & Distance M.Com Admission Guidance in Surat",
     overview:
-      "Online and ODL M.Com (Master of Commerce) programmes deepen knowledge in corporate accounting, financial management, taxation, business research, and banking — well suited to commerce graduates, accounting professionals, and educators.",
-    duration: "2 Years (4 Semesters), subject to admitting university regulations.",
+      "Online and ODL M.Com (Master of Commerce) programmes focus on advanced corporate accounting, financial management, taxation, business research, and banking — well suited to commerce graduates, accounting professionals, and educators.",
+    duration:
+      "Typically 2 years (4 semesters), subject to admitting university regulations.",
     eligibility:
-      "Bachelor's degree in Commerce, Management (B.Com/BBA), or equivalent degree from a UGC-recognised university (verify stream flexibility per university).",
-    modes: "Offered in Online mode and ODL mode across recognised Indian universities.",
+      "Bachelor's degree in Commerce, Management, or an accepted equivalent discipline from a UGC-recognised university (confirm stream rules in the university prospectus).",
+    modes:
+      "Offered in Online mode and ODL mode across recognised Indian universities.",
     assessments:
       "Internal assignments/assessments plus term-end semester examinations conducted under university guidelines.",
-    universities: [
-      { name: "Manipal University, Jaipur", mode: "Online", note: "Verify current session Online M.Com status on deb.ugc.ac.in." },
-      { name: "Jain University", mode: "Online", note: "Compare electives and total programme cost." },
-      { name: "Lovely Professional University", mode: "Online & ODL", note: "Review official prospectus and fee breakdown." },
-      { name: "IGNOU", mode: "ODL & Online", note: "Confirm regional centre and exam schedules." }
+    sampleUniversities: [
+      "Manipal University, Jaipur",
+      "Jain University",
+      "Lovely Professional University",
+      "IGNOU"
     ],
     blogLinks: [
+      {
+        title: "How to Compare the Total Cost of Online Degree Courses",
+        url: "https://blog.edyoucate.in/compare-online-degree-total-cost.html"
+      },
       {
         title: "Distance Education in Surat: A Student's Guide",
         url: "https://blog.edyoucate.in/distance-education-in-surat.html"
@@ -361,7 +393,7 @@ const PROGRAMMES = [
     faqs: [
       {
         q: "How is Online M.Com different from Online MBA?",
-        a: "M.Com focuses deeply on accounting, taxation, finance, and commerce theory, whereas MBA provides broader managerial training across strategy, marketing, HR, operations, and finance."
+        a: "M.Com concentrates on accounting, taxation, finance, and commerce theory, whereas MBA covers broader management functions including strategy, marketing, HR, operations, and finance."
       }
     ],
     related: ["online-bcom", "online-mba", "online-ma"]
@@ -462,7 +494,7 @@ function navbarCommon() {
       id="main-nav" aria-label="Primary Navigation">
       <div class="max-w-7xl mx-auto flex justify-between items-center w-full">
         <a href="/" class="shrink-0 flex items-center">
-          <img src="/images/logo-resize.webp" alt="edYOUcate Online &amp; Distance Education" width="240" height="60"
+          <img src="/images/logo-resize.webp" alt="edYOUcate Online &amp; Distance Education" width="240" height="60" decoding="async"
             class="h-14 sm:h-16 w-auto object-contain" />
         </a>
         <div class="hidden lg:flex menu-gradient-span font-bold text-[14px] xl:text-[15px] gap-5">
@@ -475,7 +507,7 @@ function navbarCommon() {
           <a href="/#contact">Contact</a>
         </div>
         <div class="hidden lg:flex items-center gap-4">
-          <a href="/#degree-finder" data-track-cta="subpage_navbar_counselling"
+          <a href="/#degree-finder"
             class="bg-brand-red text-white px-5 py-2.5 rounded-full font-bold hover:bg-brand-redHover transition-colors flex items-center gap-2 text-sm shadow-md">
             Find Programme <span aria-hidden="true">↗</span>
           </a>
@@ -498,7 +530,7 @@ function navbarCommon() {
           <a href="/online-bba/" class="hover:text-[#E50000]">Online BBA</a>
           <a href="/online-bca/" class="hover:text-[#E50000]">Online BCA</a>
           <a href="/online-bcom/" class="hover:text-[#E50000]">Online B.Com</a>
-          <a href="/#degree-finder" data-track-cta="subpage_mobile_counselling"
+          <a href="/#degree-finder"
             class="mt-2 text-center w-full bg-[#E50000] text-white py-3 rounded-xl font-semibold">
             Find the Right Programme →
           </a>
@@ -514,13 +546,13 @@ function footerCommon() {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/15">
         <div>
-          <div class="text-2xl font-extrabold font-poppins mb-3">edYOUcate</div>
+          <h2 class="text-2xl font-extrabold font-poppins mb-3">edYOUcate</h2>
           <p class="text-white/75 text-sm leading-relaxed">
             Independent online and distance education consultancy in Surat and Kamrej — not a degree-awarding university.
           </p>
         </div>
         <div>
-          <h3 class="font-bold text-sm uppercase tracking-wider mb-3">UG Programmes</h3>
+          <h2 class="font-bold text-sm uppercase tracking-wider mb-3">UG Programmes</h2>
           <ul class="space-y-2 text-sm text-white/75">
             <li><a href="/ug-programmes/" class="hover:text-white">All UG Programmes</a></li>
             <li><a href="/online-bba/" class="hover:text-white">Online BBA</a></li>
@@ -530,7 +562,7 @@ function footerCommon() {
           </ul>
         </div>
         <div>
-          <h3 class="font-bold text-sm uppercase tracking-wider mb-3">PG Programmes</h3>
+          <h2 class="font-bold text-sm uppercase tracking-wider mb-3">PG Programmes</h2>
           <ul class="space-y-2 text-sm text-white/75">
             <li><a href="/pg-programmes/" class="hover:text-white">All PG Programmes</a></li>
             <li><a href="/online-mba/" class="hover:text-white">Online MBA</a></li>
@@ -540,7 +572,7 @@ function footerCommon() {
           </ul>
         </div>
         <div>
-          <h3 class="font-bold text-sm uppercase tracking-wider mb-3">Offices in Surat</h3>
+          <h2 class="font-bold text-sm uppercase tracking-wider mb-3">Offices in Surat</h2>
           <p class="text-xs text-white/75 leading-relaxed mb-2">
             <strong>Head Office:</strong> C-1 Purnima Society, Ghod Dod Road, Surat - 395007 ·
             <a href="tel:08866230077" class="text-[#4ade80] underline">08866230077</a>
@@ -626,14 +658,11 @@ function buildProgrammePage(p) {
     )
     .join("\n");
 
-  const uniRows = p.universities
+  const uniItems = p.sampleUniversities
     .map(
-      (u) => `<div class="bg-white border border-gray-200 rounded-2xl p-5">
-        <div class="flex items-center justify-between gap-2 mb-1.5">
-          <h3 class="font-poppins font-bold text-brand-dark text-base">${u.name}</h3>
-          <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-red-50 text-brand-red border border-red-200">${u.mode}</span>
-        </div>
-        <p class="text-xs text-brand-muted leading-relaxed">${u.note}</p>
+      (name) => `<div class="bg-[#F4F5F8] border border-gray-200 rounded-2xl p-4">
+        <h3 class="font-poppins font-bold text-brand-dark text-sm mb-1">${name}</h3>
+        <p class="text-xs text-brand-muted leading-relaxed">Verify current-session ${p.shortName} entitlement, mode (Online/ODL), and fees directly on <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-brand-red underline font-semibold">deb.ugc.ac.in</a> &amp; the university portal.</p>
       </div>`
     )
     .join("\n");
@@ -695,7 +724,7 @@ ${navbarCommon()}
         </p>
 
         <div class="flex flex-wrap gap-3.5">
-          <a href="/#degree-finder" data-track-cta="${p.slug}_hero_counselling"
+          <a href="/#degree-finder"
             class="bg-[#E50000] hover:bg-[#C70000] text-white font-bold px-6 py-3.5 rounded-full text-sm inline-flex items-center gap-2 transition-colors">
             <i class="ti ti-search" aria-hidden="true"></i>
             <span>Find the Right Programme</span>
@@ -713,7 +742,7 @@ ${navbarCommon()}
     <section class="py-14 px-4 sm:px-6 lg:px-8">
       <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Eligibility Requirements</h2>
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">General Eligibility Framework</h2>
           <p class="text-sm text-brand-muted leading-relaxed">${p.eligibility}</p>
         </div>
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
@@ -731,20 +760,28 @@ ${navbarCommon()}
       </div>
     </section>
 
-    <!-- Eligible University Options & Consultancy Disclosure -->
+    <!-- Awarding Institution, UGC-DEB Verification & Universities -->
     <section class="py-12 px-4 sm:px-6 lg:px-8 bg-white border-y border-gray-200">
       <div class="max-w-6xl mx-auto">
         <div class="mb-8">
           <h2 class="font-poppins text-2xl sm:text-3xl font-bold text-brand-dark mb-3">
-            Eligible University Options &amp; Actual Awarding Institution
+            Awarding Institution &amp; UGC-DEB Verification
           </h2>
-          <p class="text-sm text-brand-muted max-w-3xl leading-relaxed">
-            <strong>Important:</strong> edYOUcate is an independent admission consultancy in Surat and Kamrej, not a degree-awarding university. Your degree is conferred exclusively by the admitting university. Always verify the university, exact ${p.shortName} programme, study mode, and valid academic session directly on
-            <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline">https://deb.ugc.ac.in/</a>.
+          <p class="text-sm text-brand-muted max-w-4xl leading-relaxed mb-4">
+            <strong>Important Consultancy Disclosure:</strong> edYOUcate is an independent admission consultancy in Surat and Kamrej — not a degree-awarding university or exclusive university partner. Your degree is awarded exclusively by the admitting university. Before enrolling in any ${p.shortName} programme, verify all four details on the official UGC-DEB portal (<a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline">https://deb.ugc.ac.in/</a>):
           </p>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-semibold text-brand-dark mb-6">
+            <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">1. Recognised / Entitled University Name</li>
+            <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">2. Exact ${p.shortName} Programme Title</li>
+            <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">3. Approved Mode (Online vs ODL)</li>
+            <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">4. Valid Academic Session / Intake</li>
+          </ul>
+          <h3 class="font-poppins text-lg font-bold text-brand-dark mb-3">
+            Sample Universities Commonly Compared for ${p.shortName}
+          </h3>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          ${uniRows}
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          ${uniItems}
         </div>
       </div>
     </section>
@@ -753,23 +790,23 @@ ${navbarCommon()}
     <section class="py-14 px-4 sm:px-6 lg:px-8">
       <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Fee Structure &amp; Official Sources</h2>
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Fee Information &amp; Official Sources</h2>
           <p class="text-sm text-brand-muted leading-relaxed mb-4">
-            Tuition fees, registration fees, and examination charges are determined by each university and vary by intake session and payment plan (semester-wise vs annual). Rather than quoting unverified estimates, edYOUcate reviews each university's current official fee circular with you during counselling.
+            Tuition fees, registration fees, and examination charges are set solely by each admitting university and vary by intake session and payment plan. edYOUcate does not publish unverified flat fee estimates; during counselling, we review the admitting university's current official fee circular with you line by line.
           </p>
           <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold uppercase tracking-wider text-brand-red underline inline-flex items-center gap-1">
-            Verify University Status on UGC-DEB <i class="ti ti-external-link" aria-hidden="true"></i>
+            Official UGC-DEB Recognition Portal <i class="ti ti-external-link" aria-hidden="true"></i>
           </a>
         </div>
 
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
           <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Refund Policy &amp; Regulatory Sources</h2>
           <p class="text-sm text-brand-muted leading-relaxed mb-4">
-            Admission cancellations and fee refunds are governed by the admitting university's official refund policy and applicable University Grants Commission (UGC) fee-refund notifications. Always review the university's published refund schedule before paying tuition fees.
+            Admission cancellations and fee refunds are governed by the admitting university's official refund rules and applicable University Grants Commission (UGC) fee-refund policy circulars. Always check the admitting university's official refund document before paying any fee.
           </p>
           <div class="flex flex-wrap gap-4 text-xs font-bold text-brand-red">
             <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer" class="underline inline-flex items-center gap-1">
-              UGC Official Portal <i class="ti ti-external-link" aria-hidden="true"></i>
+              UGC Official Website <i class="ti ti-external-link" aria-hidden="true"></i>
             </a>
             <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="underline inline-flex items-center gap-1">
               UGC-DEB Portal <i class="ti ti-external-link" aria-hidden="true"></i>
@@ -883,7 +920,7 @@ ${navbarCommon()}
         <h1 class="font-poppins text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">${h1}</h1>
         <p class="text-white/85 text-base lg:text-lg max-w-3xl leading-relaxed mb-6">${intro}</p>
         <div class="flex flex-wrap gap-3">
-          <a href="/#degree-finder" data-track-cta="${slug}_find_programme"
+          <a href="/#degree-finder"
             class="bg-[#E50000] hover:bg-[#C70000] text-white font-bold px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
             Find the Right Programme
           </a>

@@ -72,11 +72,12 @@
       });
     },
     generateLead: function (meta) {
+      if (!meta || meta.leadAccepted !== true) return;
       pushEvent("generate_lead", {
-        service: (meta && meta.service) || "counselling_enquiry",
-        study_mode: (meta && meta.studyMode) || "unknown",
-        branch: (meta && meta.branch) || "surat",
-        programme_level: (meta && meta.level) || "unspecified",
+        service: meta.service || "counselling_enquiry",
+        study_mode: meta.studyMode || "unknown",
+        branch: meta.branch || "surat",
+        programme_level: meta.level || "unspecified",
       });
     },
     whatsappClick: function (context) {
@@ -94,16 +95,13 @@
         cta_location: location || "footer",
       });
     },
-    bookCounselling: function (ctaLocation, meta) {
-      pushEvent(
-        "book_counselling",
-        Object.assign(
-          {
-            cta_location: ctaLocation || "cta_button",
-          },
-          meta || {}
-        )
-      );
+    bookCounselling: function (meta) {
+      if (!meta || meta.appointmentConfirmed !== true) return;
+      pushEvent("book_counselling", {
+        service: meta.service || "counselling_appointment",
+        branch: meta.branch || "surat",
+        study_mode: meta.studyMode || "unspecified",
+      });
     },
   };
 
@@ -137,12 +135,6 @@
           branch: waBranch,
           service: waHref.indexOf("channel") !== -1 ? "whatsapp_channel" : "counselling",
         });
-        return;
-      }
-
-      var cta = e.target.closest("[data-track-cta]");
-      if (cta) {
-        window.edyoucateTrack.bookCounselling(cta.getAttribute("data-track-cta"));
       }
     });
   });

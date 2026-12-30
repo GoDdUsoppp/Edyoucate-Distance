@@ -568,6 +568,8 @@ async function submitNewCtaForm(event) {
   const levelSelect = document.getElementById("form-level");
   const subgroupSelect = document.getElementById("form-subgroup");
   const courseSelect = document.getElementById("form-course");
+  const consentInput = document.getElementById("form-consent");
+  const consentWrap = document.getElementById("form-consent-wrap");
   const errorMsg = document.getElementById("form-error");
   const successBox = document.getElementById("form-success");
   const submitBtn = document.getElementById("form-submit-btn");
@@ -584,19 +586,31 @@ async function submitNewCtaForm(event) {
   if (!levelSelect.value) invalidFields.push("form-level");
   if (!subgroupSelect.value) invalidFields.push("form-subgroup");
   if (!courseSelect.value) invalidFields.push("form-course");
+  if (!consentInput || !consentInput.checked) invalidFields.push("form-consent");
 
-  [nameInput, waInput, statusSelect, branchSelect, levelSelect, subgroupSelect, courseSelect].forEach(
+  [nameInput, waInput, statusSelect, branchSelect, levelSelect, subgroupSelect, courseSelect, consentInput].forEach(
     (el) => {
       if (el) setFieldInvalid(el, invalidFields.includes(el.id));
     }
   );
+  if (consentWrap) {
+    const consentInvalid = invalidFields.includes("form-consent");
+    consentWrap.classList.toggle("border-[#c81e1e]", consentInvalid);
+    consentWrap.classList.toggle("bg-red-50/40", consentInvalid);
+  }
 
   if (invalidFields.length > 0) {
     if (errorMsg) {
-      errorMsg.textContent =
-        num.length > 0 && (num.length < 10 || num.length > 13)
-          ? "Please enter a valid 10-digit WhatsApp / phone number and complete all required fields."
-          : "Please complete all required fields before submitting.";
+      if (invalidFields.length === 1 && invalidFields[0] === "form-consent") {
+        errorMsg.textContent =
+          "Please tick the consent checkbox agreeing to the Privacy Policy before submitting.";
+      } else if (num.length > 0 && (num.length < 10 || num.length > 13)) {
+        errorMsg.textContent =
+          "Please enter a valid 10-digit WhatsApp / phone number and complete all required fields.";
+      } else {
+        errorMsg.textContent =
+          "Please complete all required fields and provide consent before submitting.";
+      }
       errorMsg.classList.remove("hidden");
     }
     if (successBox) successBox.classList.add("hidden");
@@ -622,14 +636,19 @@ async function submitNewCtaForm(event) {
     ? branchSelect.options[branchSelect.selectedIndex].text
     : "Ghod Dod Road, Surat";
 
-  const config = window.EDYOUCATE_FORM_CONFIG || { endpoint: "", crmMode: "whatsapp_handoff" };
+  const config = window.EDYOUCATE_FORM_CONFIG || {};
+  const postEndpoint =
+    config.disablePost === true
+      ? ""
+      : typeof config.endpoint === "string" && config.endpoint.length > 0
+        ? config.endpoint
+        : "/api/enquiry";
   const signature = [selectedMode, levelText, courseText, branchVal, num.slice(-4)].join("|");
   const now = Date.now();
   if (isSubmitting || (signature === lastSubmittedSignature && now - lastSubmittedAt < 8000)) {
     if (errorMsg) {
-      errorMsg.textContent = config.endpoint
-        ? "Your enquiry was just sent. Please wait a moment before submitting again, or call 08866230077."
-        : "WhatsApp handoff was just opened for these details. Please wait a moment before trying again, or call 08866230077.";
+      errorMsg.textContent =
+        "Your enquiry was just processed. Please wait a moment before submitting again, or call 08866230077.";
       errorMsg.classList.remove("hidden");
     }
     return;
@@ -638,7 +657,7 @@ async function submitNewCtaForm(event) {
   isSubmitting = true;
   if (submitBtn) {
     submitBtn.disabled = true;
-    submitBtn.textContent = config.endpoint ? "Submitting enquiry..." : "Opening WhatsApp...";
+    submitBtn.textContent = postEndpoint ? "Submitting enquiry..." : "Opening WhatsApp...";
   }
   const targetWaNumber = branchVal === "kamrej" ? "918866230088" : "918866230077";
   const message =
@@ -662,9 +681,33 @@ async function submitNewCtaForm(event) {
 
   const waUrl = "https://wa.me/" + targetWaNumber + "?text=" + encodeURIComponent(message);
 
+  const openWhatsAppHandoff = () => {
+    lastSubmittedSignature = signature;
+    lastSubmittedAt = Date.now();
+
+    window.open(waUrl, "_blank", "noopener,noreferrer");
+
+    if (window.edyoucateTrack) {
+      window.edyoucateTrack.whatsappClick({
+        location: "degree_finder_handoff",
+        branch: branchVal,
+        service: "counselling_enquiry",
+      });
+    }
+
+    if (successBox) {
+      successBox.innerHTML =
+        '<p class="font-bold text-emerald-900 text-xs">WhatsApp handoff opened.</p>' +
+        '<p class="text-[11px] text-emerald-800 mt-1">Please send the pre-filled message in WhatsApp to connect with our counsellor (no automated CRM lead was recorded here). If WhatsApp did not open, <a href="' +
+        waUrl +
+        '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">click here to open WhatsApp</a>, call <a href="tel:08866230077" class="underline font-semibold">08866230077</a>, or email <a href="mailto:info@edyoucate.in" class="underline font-semibold">info@edyoucate.in</a>.</p>';
+      successBox.classList.remove("hidden");
+    }
+  };
+
   try {
-    if (config.endpoint) {
-      const response = await fetch(config.endpoint, {
+    if (postEndpoint) {
+      const response = await fetch(postEndpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
@@ -676,12 +719,46 @@ async function submitNewCtaForm(event) {
           education_level: levelText,
           stream: streamText,
           programme: courseText,
+          consent: true,
           page_path: window.location.pathname,
           site_host: window.location.hostname || "online.edyoucate.in",
         }),
       });
 
+      // Local static servers without serverless API return 404/405 for /api/enquiry; preserve WhatsApp handoff safely
+      if (response.status === 404 || response.status === 405) {
+        openWhatsAppHandoff();
+        return;
+      }
+
       const result = await response.json().catch(() => null);
+
+      if (response.status === 400) {
+        if (result && Array.isArray(result.invalidFields) && result.invalidFields.length > 0) {
+          result.invalidFields.forEach((fid) => setFieldInvalid(document.getElementById(fid), true));
+          const firstField = document.getElementById(result.invalidFields[0]);
+          if (firstField) firstField.focus();
+        }
+        if (errorMsg) {
+          errorMsg.textContent =
+            (result && result.message) ||
+            "Please complete all required fields and accept the Privacy Policy consent.";
+          errorMsg.classList.remove("hidden");
+        }
+        if (window.edyoucateTrack) {
+          window.edyoucateTrack.formError(
+            "counselling_form",
+            (result && result.invalidFields) || ["server_validation"]
+          );
+        }
+        return;
+      }
+
+      if (response.ok && result && result.crmConfigured === false && result.fallback === "whatsapp_handoff") {
+        openWhatsAppHandoff();
+        return;
+      }
+
       const leadAccepted = Boolean(
         response.ok &&
           result &&
@@ -724,27 +801,7 @@ async function submitNewCtaForm(event) {
         successBox.classList.remove("hidden");
       }
     } else {
-      lastSubmittedSignature = signature;
-      lastSubmittedAt = Date.now();
-
-      window.open(waUrl, "_blank", "noopener,noreferrer");
-
-      if (window.edyoucateTrack) {
-        window.edyoucateTrack.whatsappClick({
-          location: "degree_finder_handoff",
-          branch: branchVal,
-          service: "counselling_enquiry",
-        });
-      }
-
-      if (successBox) {
-        successBox.innerHTML =
-          '<p class="font-bold text-emerald-900 text-xs">WhatsApp handoff opened.</p>' +
-          '<p class="text-[11px] text-emerald-800 mt-1">Please send the pre-filled message in WhatsApp to connect with our counsellor (no automated form submission was recorded here). If WhatsApp did not open, <a href="' +
-          waUrl +
-          '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">click here to open WhatsApp</a>, call <a href="tel:08866230077" class="underline font-semibold">08866230077</a>, or email <a href="mailto:info@edyoucate.in" class="underline font-semibold">info@edyoucate.in</a>.</p>';
-        successBox.classList.remove("hidden");
-      }
+      openWhatsAppHandoff();
     }
   } catch (err) {
     if (errorMsg) {
@@ -769,6 +826,7 @@ async function submitNewCtaForm(event) {
 document.addEventListener("DOMContentLoaded", () => {
   const formEl = document.getElementById("counselling-form");
   if (formEl) {
+    formEl.noValidate = true;
     formEl.addEventListener("submit", submitNewCtaForm);
     formEl.addEventListener(
       "focusin",
@@ -777,6 +835,18 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       { once: true }
     );
+  }
+  const consentEl = document.getElementById("form-consent");
+  const consentWrap = document.getElementById("form-consent-wrap");
+  if (consentEl) {
+    consentEl.addEventListener("change", () => {
+      if (consentEl.checked) {
+        setFieldInvalid(consentEl, false);
+        if (consentWrap) {
+          consentWrap.classList.remove("border-[#c81e1e]", "bg-red-50/40");
+        }
+      }
+    });
   }
   selectMode("distance");
 });

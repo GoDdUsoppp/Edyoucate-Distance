@@ -84,7 +84,7 @@
     <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" />
   </noscript>
-  <link rel="stylesheet" href="/css/style.css?v=20261230b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261230c" />
   <link rel="preload" href="/css/tabler-icons.min.css" as="style"
     onload="this.onload=null;this.rel='stylesheet';" />
   <noscript>
@@ -1574,7 +1574,7 @@
                 </p>
               </div>
 
-              <form id="counselling-form" class="p-6 sm:p-8 text-left bg-white relative z-20" novalidate>
+              <form id="counselling-form" action="/api/enquiry" method="POST" accept-charset="UTF-8" class="p-6 sm:p-8 text-left bg-white relative z-20">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
                   <div>
                     <label for="form-name" class="block text-[10px] font-bold tracking-[0.08em] uppercase text-gray-700 mb-2">
@@ -1658,6 +1658,9 @@
                   <select id="form-level" name="level" onchange="onLevelChange()" required
                     class="w-full bg-white border border-gray-200 rounded-xl px-4 py-3.5 text-sm text-gray-800 font-semibold outline-none focus:border-[#c81e1e] focus:ring-2 focus:ring-red-100 transition-all cursor-pointer">
                     <option value="" disabled selected hidden>Select your education level...</option>
+                    <option value="Undergraduate (UG) Programs">Undergraduate (UG) Programs</option>
+                    <option value="Postgraduate (PG) Programs">Postgraduate (PG) Programs</option>
+                    <option value="Diploma &amp; Certificate Programs">Diploma &amp; Certificate Programs</option>
                   </select>
                 </div>
 
@@ -1686,6 +1689,20 @@
                 </div>
                 <div id="form-success" role="status" aria-live="polite"
                   class="hidden text-left mb-4 bg-emerald-50 p-3.5 rounded-xl border border-emerald-200">
+                </div>
+
+                <div id="form-consent-wrap"
+                  class="bg-gray-50 border border-gray-200 rounded-xl p-3 mb-4 transition-colors">
+                  <label for="form-consent" class="flex items-start gap-2.5 cursor-pointer">
+                    <input id="form-consent" name="consent" type="checkbox" value="yes" required
+                      aria-describedby="form-error"
+                      class="mt-0.5 w-4 h-4 shrink-0 rounded border-gray-300 accent-[#c81e1e] text-[#c81e1e] focus:ring-2 focus:ring-[#c81e1e] cursor-pointer" />
+                    <span class="text-[11px] leading-relaxed text-gray-700 font-medium">
+                      I consent to edYOUcate collecting my personal information to contact me via phone or WhatsApp regarding online and distance education counselling. I have read and agree to the
+                      <a href="/privacy-policy/" target="_blank" rel="noopener noreferrer"
+                        class="text-[#c81e1e] font-semibold underline hover:text-red-800">Privacy Policy</a>.
+                    </span>
+                  </label>
                 </div>
 
                 <button id="form-submit-btn" type="submit"
@@ -1923,12 +1940,43 @@
         </div>
       </div>
 
+      <!-- OUR WEBSITES -->
+      <div class="mt-10 pt-8 border-t border-white/15">
+        <h2 class="text-white font-bold text-base mb-4">Our Websites</h2>
+        <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-sm">
+          <li>
+            <a href="https://www.edyoucate.in/" target="_blank" rel="noopener noreferrer"
+              class="block rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-3.5 text-white font-semibold transition-colors">
+              NIOS Open Schooling
+              <span class="block text-xs text-white/70 font-normal mt-0.5">www.edyoucate.in</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://online.edyoucate.in/"
+              class="block rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-3.5 text-white font-semibold transition-colors">
+              Online &amp; Distance Education
+              <span class="block text-xs text-white/70 font-normal mt-0.5">online.edyoucate.in</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://blog.edyoucate.in/" target="_blank" rel="noopener noreferrer"
+              class="block rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-3.5 text-white font-semibold transition-colors">
+              Education &amp; Career Guidance Blog
+              <span class="block text-xs text-white/70 font-normal mt-0.5">blog.edyoucate.in</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
       <!-- BOTTOM COPYRIGHT & COOKIE PREFERENCES -->
-      <div class="mt-12 pt-6 border-t border-white/15 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <div class="mt-8 pt-6 border-t border-white/15 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
         <p class="text-white/75 text-xs">
           © 2026 edYOUcate. Independent Education Consultancy (not a degree-awarding university).
         </p>
         <div class="flex flex-wrap items-center justify-center gap-4 text-xs text-white/80">
+          <a href="/privacy-policy/" class="underline hover:text-white">
+            Privacy Policy
+          </a>
           <button type="button" data-open-consent class="underline hover:text-white cursor-pointer">
             Cookie Preferences
           </button>

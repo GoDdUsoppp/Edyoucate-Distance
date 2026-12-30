@@ -471,7 +471,7 @@ function headCommon({ title, description, canonical, jsonLd }) {
     <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
   </noscript>
-  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/style.css?v=20261230" />
   <link rel="preload" href="/css/tabler-icons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet';" />
   <noscript><link rel="stylesheet" href="/css/tabler-icons.min.css" /></noscript>
 

@@ -119,31 +119,6 @@ const EP_DATA = {
         label: "Undergraduate (UG) — All Streams",
         subgroups: [
           {
-            label: "Engineering & Technology",
-            courses: [
-              "B.Tech Computer Science",
-              "B.Tech Artificial Intelligence",
-              "B.Tech Data Science",
-              "B.Tech Mechanical",
-              "B.Tech Civil",
-              "B.Tech Electrical",
-              "B.Tech Electronics & Communication",
-            ],
-          },
-          {
-            label: "Medical & Healthcare",
-            courses: [
-              "MBBS",
-              "BDS",
-              "BAMS",
-              "BHMS",
-              "B.Sc Nursing",
-              "BPT — Physiotherapy",
-              "B.Pharm",
-              "BMLT — Medical Lab Technology",
-            ],
-          },
-          {
             label: "Commerce & Management",
             courses: [
               "B.Com",
@@ -177,68 +152,11 @@ const EP_DATA = {
               "B.Sc Cloud Computing",
             ],
           },
-          {
-            label: "Law",
-            courses: ["LLB (3 Year)", "BA LLB (5 Year)", "BBA LLB (5 Year)"],
-          },
-          {
-            label: "Design & Creative",
-            courses: [
-              "B.Des Fashion Design",
-              "B.Des Interior Design",
-              "B.Des Graphic Design",
-              "B.Des Animation",
-              "B.Des UI/UX Design",
-              "BFA — Fine Arts",
-            ],
-          },
-          {
-            label: "Hospitality & Tourism",
-            courses: [
-              "BHM — Hotel Management",
-              "B.Sc Travel & Tourism",
-              "Culinary Arts",
-              "Event Management",
-            ],
-          },
-          {
-            label: "Agriculture",
-            courses: [
-              "B.Sc Agriculture",
-              "B.Sc Horticulture",
-              "B.Sc Forestry",
-              "B.Tech Dairy Technology",
-              "B.Sc Fisheries",
-            ],
-          },
-          {
-            label: "Education",
-            courses: [
-              "B.Ed — Bachelor of Education",
-              "Integrated BA B.Ed",
-              "Integrated B.Sc B.Ed",
-              "D.El.Ed — Elementary Education",
-            ],
-          },
         ],
       },
       {
         label: "Postgraduate (PG) / Master's",
         subgroups: [
-          {
-            label: "Engineering & Technology",
-            courses: [
-              "M.Tech Computer Science",
-              "M.Tech Mechanical",
-              "M.Tech Civil",
-              "M.Tech Electrical",
-              "ME — Master of Engineering",
-              "M.Sc Computer Science",
-              "M.Sc Data Science",
-              "M.Sc Artificial Intelligence",
-              "MCA",
-            ],
-          },
           {
             label: "Management",
             courses: [
@@ -250,9 +168,6 @@ const EP_DATA = {
               "MBA Business Analytics",
               "PGDM",
               "Executive MBA",
-              "Master in HRM",
-              "Master in Marketing",
-              "Master in Finance",
             ],
           },
           {
@@ -263,33 +178,6 @@ const EP_DATA = {
               "Master of Accounting",
               "Master of Banking & Insurance",
               "Master of Economics",
-            ],
-          },
-          {
-            label: "Science",
-            courses: [
-              "M.Sc Physics",
-              "M.Sc Chemistry",
-              "M.Sc Mathematics",
-              "M.Sc Biology",
-              "M.Sc Biotechnology",
-              "M.Sc Microbiology",
-              "M.Sc Environmental Science",
-              "M.Sc Data Science",
-            ],
-          },
-          {
-            label: "Arts & Humanities",
-            courses: [
-              "MA English",
-              "MA Hindi",
-              "MA History",
-              "MA Political Science",
-              "MA Sociology",
-              "MA Psychology",
-              "MA Economics",
-              "MA Geography",
-              "MA Public Administration",
             ],
           },
           {
@@ -304,49 +192,16 @@ const EP_DATA = {
             ],
           },
           {
-            label: "Education",
-            courses: ["M.Ed", "MA Education", "M.P.Ed — Physical Education"],
-          },
-          { label: "Law", courses: ["LLM — Master of Laws"] },
-          {
-            label: "Medical & Healthcare",
+            label: "Arts & Humanities",
             courses: [
-              "MD",
-              "MS — Master of Surgery",
-              "MDS — Dental Surgery",
-              "M.Pharm",
-              "M.Sc Nursing",
-              "MPH — Public Health",
-              "MPT — Physiotherapy",
-            ],
-          },
-          {
-            label: "Agriculture",
-            courses: [
-              "M.Sc Agriculture",
-              "M.Tech Agricultural Engineering",
-              "M.Sc Horticulture",
-              "M.Sc Forestry",
-              "M.Sc Agronomy",
-            ],
-          },
-          {
-            label: "Design & Creative",
-            courses: [
-              "M.Des — Master of Design",
-              "MFA — Master of Fine Arts",
-              "MA Animation",
-              "MA Graphic Design",
-              "MA Interior Design",
-            ],
-          },
-          {
-            label: "Hospitality & Tourism",
-            courses: [
-              "MHM — Hotel Management",
-              "MBA Hospitality",
-              "MA Tourism Management",
-              "MA Event Management",
+              "MA English",
+              "MA Hindi",
+              "MA History",
+              "MA Political Science",
+              "MA Sociology",
+              "MA Psychology",
+              "MA Economics",
+              "MA Public Administration",
             ],
           },
         ],
@@ -354,7 +209,7 @@ const EP_DATA = {
     ],
   },
   distance: {
-    info: "Distance education is UGC-DEB approved. Study via printed/digital material and appear for exams at a nearby centre. Ideal for working professionals and homemakers.",
+    info: "Open & Distance Learning (ODL) uses self-learning materials with exams at university-authorised centres. Always verify university, programme, mode & session on deb.ugc.ac.in.",
     levels: [
       {
         label: "Undergraduate (UG) Programs",
@@ -414,7 +269,6 @@ const EP_DATA = {
               "MA Sociology",
               "MA Psychology",
               "MA Public Administration",
-              "MA Sanskrit",
               "MSW — Social Work",
             ],
           },
@@ -422,7 +276,7 @@ const EP_DATA = {
             label: "Commerce & Management",
             courses: [
               "M.Com",
-              "MBA (Distance)",
+              "MBA (ODL)",
               "PGDBA — Business Administration",
               "PGDHRM — HR Management",
               "PGDMM — Marketing Management",
@@ -432,26 +286,10 @@ const EP_DATA = {
           {
             label: "Computer & IT",
             courses: [
-              "MCA (Distance)",
+              "MCA (ODL)",
               "M.Sc Computer Science",
               "PGDCA — Computer Applications",
               "PGDIT — Information Technology",
-            ],
-          },
-          {
-            label: "Education",
-            courses: [
-              "B.Ed — Bachelor of Education",
-              "M.Ed — Master of Education",
-              "D.El.Ed — Elementary Education",
-            ],
-          },
-          {
-            label: "Library & Other",
-            courses: [
-              "M.Lib — Library Science",
-              "PGDJMC — Journalism & Mass Communication",
-              "PGDRD — Rural Development",
             ],
           },
         ],
@@ -465,7 +303,6 @@ const EP_DATA = {
               "Diploma in Computer Application (DCA)",
               "Diploma in Business Management",
               "Diploma in Journalism",
-              "Diploma in Yoga",
               "Diploma in Tourism Management",
             ],
           },
@@ -474,8 +311,6 @@ const EP_DATA = {
             courses: [
               "Certificate in Computer Basics",
               "Certificate in Spoken English",
-              "Certificate in Tourism Management",
-              "Certificate in Yoga",
               "Certificate in Accounting (Tally)",
             ],
           },
@@ -484,7 +319,7 @@ const EP_DATA = {
     ],
   },
   online: {
-    info: "Online degrees are fully UGC-DEB approved. Attend live + recorded lectures, submit assignments digitally, and give exams online or at a nearby centre.",
+    info: "Online programmes are delivered digitally via LMS with live/recorded lectures and proctored online or centre exams. Verify current session recognition on deb.ugc.ac.in.",
     levels: [
       {
         label: "MBA Specialisations",
@@ -501,11 +336,9 @@ const EP_DATA = {
               "MBA Digital Marketing",
               "MBA Healthcare Management",
               "MBA Logistics & Supply Chain",
-              "MBA Retail Management",
               "MBA International Business",
               "MBA Banking & Finance",
               "MBA IT Management",
-              "MBA Hotel & Hospitality",
               "Executive MBA",
             ],
           },
@@ -523,7 +356,6 @@ const EP_DATA = {
               "BBA HR",
               "BBA Digital Marketing",
               "BBA Entrepreneurship",
-              "BBA Aviation & Hospitality",
             ],
           },
         ],
@@ -540,7 +372,6 @@ const EP_DATA = {
               "M.Sc Artificial Intelligence",
               "M.Sc Cyber Security",
               "M.Sc Information Technology",
-              "M.Sc Cloud Computing",
             ],
           },
           {
@@ -550,8 +381,6 @@ const EP_DATA = {
               "B.Sc Computer Science",
               "B.Sc Data Science",
               "B.Sc Information Technology",
-              "B.Sc Animation & VFX",
-              "B.Sc Cyber Security",
             ],
           },
         ],
@@ -565,7 +394,6 @@ const EP_DATA = {
               "B.Com General",
               "B.Com Accounting & Finance",
               "B.Com Banking & Insurance",
-              "B.Com Taxation",
               "M.Com General",
               "M.Com Accounting & Finance",
             ],
@@ -610,17 +438,6 @@ const EP_DATA = {
               "PGDMM — Marketing",
             ],
           },
-          {
-            label: "Certificate Courses",
-            courses: [
-              "Certificate in Digital Marketing",
-              "Certificate in Data Analytics",
-              "Certificate in Cyber Security",
-              "Certificate in Python Programming",
-              "Certificate in Graphic Design",
-              "Certificate in Tally & Accounting",
-            ],
-          },
         ],
       },
     ],
@@ -628,57 +445,55 @@ const EP_DATA = {
 };
 
 let selectedMode = "distance";
+let isSubmitting = false;
+let lastSubmittedSignature = "";
+let lastSubmittedAt = 0;
 
 function selectMode(mode) {
+  if (!EP_DATA[mode]) return;
   selectedMode = mode;
 
-  // Reset all
-  document.getElementById("mode-regular").className =
-    "cursor-pointer border border-gray-100 rounded-xl p-3 text-center transition-all hover:bg-gray-50 flex flex-col items-center justify-center h-full";
-  document.getElementById("mode-regular").children[1].className =
-    "font-bold text-[13px] text-gray-800 leading-tight";
-  document.getElementById("mode-regular").children[2].className =
-    "text-[9px] text-gray-400 mt-1 leading-tight";
-  document.getElementById("icon-regular").className =
-    "ti ti-building-community text-gray-400 text-xl mb-1.5 transition-colors";
+  ["regular", "distance", "online"].forEach((m) => {
+    const btn = document.getElementById("mode-" + m);
+    const icon = document.getElementById("icon-" + m);
+    if (!btn) return;
+    const isActive = m === mode;
+    btn.setAttribute("aria-checked", String(isActive));
 
-  document.getElementById("mode-distance").className =
-    "cursor-pointer border border-gray-100 rounded-xl p-3 text-center transition-all hover:bg-gray-50 flex flex-col items-center justify-center h-full";
-  document.getElementById("mode-distance").children[1].className =
-    "font-bold text-[13px] text-gray-800 leading-tight";
-  document.getElementById("mode-distance").children[2].className =
-    "text-[9px] text-gray-400 mt-1 leading-tight";
-  document.getElementById("icon-distance").className =
-    "ti ti-home text-gray-400 text-xl mb-1.5 transition-colors";
+    if (isActive) {
+      btn.className =
+        "cursor-pointer border border-[#c81e1e] bg-red-50 rounded-xl p-3 text-center transition-all shadow-[0_0_0_1px_#c81e1e] flex flex-col items-center justify-center h-full focus:outline-none focus:ring-2 focus:ring-[#c81e1e]";
+      if (btn.children[1])
+        btn.children[1].className = "font-bold text-[13px] text-gray-900 leading-tight";
+      if (btn.children[2])
+        btn.children[2].className = "text-[9px] text-gray-600 mt-1 leading-tight";
+      if (icon) {
+        icon.classList.remove("text-gray-400");
+        icon.classList.add("text-[#c81e1e]");
+      }
+    } else {
+      btn.className =
+        "cursor-pointer border border-gray-200 rounded-xl p-3 text-center transition-all hover:bg-gray-50 flex flex-col items-center justify-center h-full focus:outline-none focus:ring-2 focus:ring-[#c81e1e]";
+      if (btn.children[1])
+        btn.children[1].className = "font-bold text-[13px] text-gray-800 leading-tight";
+      if (btn.children[2])
+        btn.children[2].className = "text-[9px] text-gray-500 mt-1 leading-tight";
+      if (icon) {
+        icon.classList.remove("text-[#c81e1e]");
+        icon.classList.add("text-gray-400");
+      }
+    }
+  });
 
-  document.getElementById("mode-online").className =
-    "cursor-pointer border border-gray-100 rounded-xl p-3 text-center transition-all hover:bg-gray-50 flex flex-col items-center justify-center h-full";
-  document.getElementById("mode-online").children[1].className =
-    "font-bold text-[13px] text-gray-800 leading-tight";
-  document.getElementById("mode-online").children[2].className =
-    "text-[9px] text-gray-400 mt-1 leading-tight";
-  document.getElementById("icon-online").className =
-    "ti ti-device-laptop text-gray-400 text-xl mb-1.5 transition-colors";
-
-  // Activate selected
-  const target = document.getElementById("mode-" + mode);
-  target.className =
-    "cursor-pointer border border-[#c81e1e] bg-red-50 rounded-xl p-3 text-center transition-all shadow-[0_0_0_1px_#c81e1e] flex flex-col items-center justify-center h-full";
-  target.children[1].className =
-    "font-bold text-[13px] text-gray-900 leading-tight";
-  target.children[2].className = "text-[9px] text-gray-500 mt-1 leading-tight";
-  const icon = document.getElementById("icon-" + mode);
-  icon.classList.remove("text-gray-400");
-  icon.classList.add("text-[#c81e1e]");
-
-  // Update Info Box
-  document.getElementById("form-info-box").innerHTML = EP_DATA[mode].info;
+  const infoBox = document.getElementById("form-info-box");
+  if (infoBox) infoBox.textContent = EP_DATA[mode].info;
 
   buildLevelSelect(mode);
 }
 
 function buildLevelSelect(mode) {
   const lvl = document.getElementById("form-level");
+  if (!lvl) return;
   lvl.innerHTML =
     '<option value="" disabled selected hidden>Select your education level...</option>';
   EP_DATA[mode].levels.forEach((lv, i) => {
@@ -688,17 +503,20 @@ function buildLevelSelect(mode) {
     lvl.appendChild(op);
   });
   lvl.value = "";
-  document.getElementById("form-subgroup-row").style.display = "none";
-  document.getElementById("form-course-row").style.display = "none";
+  const subRow = document.getElementById("form-subgroup-row");
+  const courseRow = document.getElementById("form-course-row");
+  if (subRow) subRow.style.display = "none";
+  if (courseRow) courseRow.style.display = "none";
 }
 
 function onLevelChange() {
-  const lvlIdx = document.getElementById("form-level").value;
-  if (lvlIdx === "") return;
-  const level = EP_DATA[selectedMode].levels[lvlIdx];
+  const lvlEl = document.getElementById("form-level");
+  if (!lvlEl || lvlEl.value === "") return;
+  const level = EP_DATA[selectedMode].levels[lvlEl.value];
   const sub = document.getElementById("form-subgroup");
-  sub.innerHTML =
-    '<option value="" disabled selected hidden>Select stream...</option>';
+  if (!sub || !level) return;
+
+  sub.innerHTML = '<option value="" disabled selected hidden>Select stream...</option>';
   level.subgroups.forEach((sg, i) => {
     const op = document.createElement("option");
     op.value = i;
@@ -706,18 +524,21 @@ function onLevelChange() {
     sub.appendChild(op);
   });
   sub.value = "";
-  document.getElementById("form-subgroup-row").style.display = "block";
-  document.getElementById("form-course-row").style.display = "none";
+  const subRow = document.getElementById("form-subgroup-row");
+  const courseRow = document.getElementById("form-course-row");
+  if (subRow) subRow.style.display = "block";
+  if (courseRow) courseRow.style.display = "none";
 }
 
 function onSubgroupChange() {
-  const lvlIdx = document.getElementById("form-level").value;
-  const sgIdx = document.getElementById("form-subgroup").value;
-  if (lvlIdx === "" || sgIdx === "") return;
-  const courses = EP_DATA[selectedMode].levels[lvlIdx].subgroups[sgIdx].courses;
+  const lvlEl = document.getElementById("form-level");
+  const sgEl = document.getElementById("form-subgroup");
+  if (!lvlEl || !sgEl || lvlEl.value === "" || sgEl.value === "") return;
+  const courses = EP_DATA[selectedMode].levels[lvlEl.value].subgroups[sgEl.value].courses;
   const csel = document.getElementById("form-course");
-  csel.innerHTML =
-    '<option value="" disabled selected hidden>Select course...</option>';
+  if (!csel) return;
+
+  csel.innerHTML = '<option value="" disabled selected hidden>Select course...</option>';
   courses.forEach((c) => {
     const op = document.createElement("option");
     op.value = c;
@@ -725,66 +546,280 @@ function onSubgroupChange() {
     csel.appendChild(op);
   });
   csel.value = "";
-  document.getElementById("form-course-row").style.display = "block";
+  const courseRow = document.getElementById("form-course-row");
+  if (courseRow) courseRow.style.display = "block";
 }
 
-function submitNewCtaForm() {
+function setFieldInvalid(el, invalid) {
+  if (!el) return;
+  el.setAttribute("aria-invalid", String(invalid));
+  el.classList.toggle("border-[#c81e1e]", invalid);
+}
+
+function escapeCsvCell(val) {
+  const str = String(val || "").replace(/"/g, '""');
+  return `"${str}"`;
+}
+
+function downloadEnquiryCsv(data) {
+  const headers = [
+    "Submitted At",
+    "Student Name",
+    "Phone",
+    "Status",
+    "Preferred Branch",
+    "Study Mode",
+    "Education Level",
+    "Stream",
+    "Programme",
+    "Source Page",
+  ];
+  const row = [
+    new Date().toISOString(),
+    data.name,
+    data.phone,
+    data.status,
+    data.branchLabel,
+    data.modeText,
+    data.levelText,
+    data.streamText,
+    data.courseText,
+    window.location.pathname,
+  ];
+  const csv = headers.map(escapeCsvCell).join(",") + "\r\n" + row.map(escapeCsvCell).join(",") + "\r\n";
+  const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "edyoucate-counselling-enquiry.csv";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+async function submitNewCtaForm(event) {
+  if (event && typeof event.preventDefault === "function") {
+    event.preventDefault();
+  }
+
   const nameInput = document.getElementById("form-name");
   const waInput = document.getElementById("form-wa");
+  const statusSelect = document.getElementById("form-status");
+  const branchSelect = document.getElementById("form-branch");
   const levelSelect = document.getElementById("form-level");
   const subgroupSelect = document.getElementById("form-subgroup");
   const courseSelect = document.getElementById("form-course");
   const errorMsg = document.getElementById("form-error");
+  const successBox = document.getElementById("form-success");
+  const submitBtn = document.getElementById("form-submit-btn");
+
+  if (!nameInput || !waInput || !levelSelect || !subgroupSelect || !courseSelect) return;
 
   const num = waInput.value.replace(/\D/g, "");
+  const invalidFields = [];
 
-  if (
-    !nameInput.value.trim() ||
-    num.length < 10 ||
-    !levelSelect.value ||
-    !subgroupSelect.value ||
-    !courseSelect.value
-  ) {
-    errorMsg.classList.remove("hidden");
-    if (!nameInput.value.trim()) nameInput.classList.add("border-[#c81e1e]");
-    if (num.length < 10) waInput.classList.add("border-[#c81e1e]");
-    if (!levelSelect.value) levelSelect.classList.add("border-[#c81e1e]");
-    if (!subgroupSelect.value) subgroupSelect.classList.add("border-[#c81e1e]");
-    if (!courseSelect.value) courseSelect.classList.add("border-[#c81e1e]");
+  if (!nameInput.value.trim()) invalidFields.push("form-name");
+  if (num.length < 10 || num.length > 13) invalidFields.push("form-wa");
+  if (statusSelect && !statusSelect.value) invalidFields.push("form-status");
+  if (branchSelect && !branchSelect.value) invalidFields.push("form-branch");
+  if (!levelSelect.value) invalidFields.push("form-level");
+  if (!subgroupSelect.value) invalidFields.push("form-subgroup");
+  if (!courseSelect.value) invalidFields.push("form-course");
+
+  [nameInput, waInput, statusSelect, branchSelect, levelSelect, subgroupSelect, courseSelect].forEach(
+    (el) => {
+      if (el) setFieldInvalid(el, invalidFields.includes(el.id));
+    }
+  );
+
+  if (invalidFields.length > 0) {
+    if (errorMsg) {
+      errorMsg.textContent =
+        num.length > 0 && (num.length < 10 || num.length > 13)
+          ? "Please enter a valid 10-digit WhatsApp / phone number and complete all required fields."
+          : "Please complete all required fields before submitting.";
+      errorMsg.classList.remove("hidden");
+    }
+    if (successBox) successBox.classList.add("hidden");
+    if (window.edyoucateTrack) {
+      window.edyoucateTrack.formError("counselling_form", invalidFields);
+    }
+    const firstBad = document.getElementById(invalidFields[0]);
+    if (firstBad) firstBad.focus();
     return;
   }
 
-  errorMsg.classList.add("hidden");
-  nameInput.classList.remove("border-[#c81e1e]");
-  waInput.classList.remove("border-[#c81e1e]");
-  levelSelect.classList.remove("border-[#c81e1e]");
-  subgroupSelect.classList.remove("border-[#c81e1e]");
-  courseSelect.classList.remove("border-[#c81e1e]");
+  if (errorMsg) errorMsg.classList.add("hidden");
 
   const levelText = levelSelect.options[levelSelect.selectedIndex].text;
   const streamText = subgroupSelect.options[subgroupSelect.selectedIndex].text;
   const courseText = courseSelect.value;
   const modeText = selectedMode.charAt(0).toUpperCase() + selectedMode.slice(1);
+  const statusText = statusSelect
+    ? statusSelect.options[statusSelect.selectedIndex].text
+    : "Not specified";
+  const branchVal = branchSelect ? branchSelect.value : "ghod_dod_road";
+  const branchLabel = branchSelect
+    ? branchSelect.options[branchSelect.selectedIndex].text
+    : "Ghod Dod Road, Surat";
 
+  const signature = [selectedMode, levelText, courseText, branchVal, num.slice(-4)].join("|");
+  const now = Date.now();
+  if (isSubmitting || (signature === lastSubmittedSignature && now - lastSubmittedAt < 8000)) {
+    if (errorMsg) {
+      errorMsg.textContent =
+        "Your enquiry was just submitted. Please wait a moment before sending again, or call 08866230077.";
+      errorMsg.classList.remove("hidden");
+    }
+    return;
+  }
+
+  isSubmitting = true;
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Submitting enquiry...";
+  }
+
+  const config = window.EDYOUCATE_FORM_CONFIG || { endpoint: "", crmMode: "whatsapp_handoff" };
+  const targetWaNumber = branchVal === "kamrej" ? "918866230088" : "918866230077";
   const message =
     "Hi, I am " +
-    nameInput.value +
-    ". I would like to request a free counselling call.\nStudy Mode: " +
+    nameInput.value.trim() +
+    ". I would like to request free admission guidance.\n" +
+    "Profile: " +
+    statusText +
+    "\nPreferred Branch: " +
+    branchLabel +
+    "\nStudy Mode: " +
     modeText +
     "\nEducation Level: " +
     levelText +
     "\nStream: " +
     streamText +
-    "\nCourse: " +
+    "\nProgramme: " +
     courseText +
     "\nPhone: " +
-    waInput.value;
+    waInput.value.trim();
 
-  window.open(
-    "https://wa.me/918866230077?text=" + encodeURIComponent(message),
-    "_blank",
-  );
+  const waUrl = "https://wa.me/" + targetWaNumber + "?text=" + encodeURIComponent(message);
+
+  try {
+    if (config.endpoint) {
+      const response = await fetch(config.endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: nameInput.value.trim(),
+          phone: waInput.value.trim(),
+          status: statusText,
+          branch: branchVal,
+          study_mode: selectedMode,
+          education_level: levelText,
+          stream: streamText,
+          programme: courseText,
+          page_path: window.location.pathname,
+          site_host: window.location.hostname || "online.edyoucate.in",
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Server returned HTTP " + response.status);
+      }
+
+      lastSubmittedSignature = signature;
+      lastSubmittedAt = Date.now();
+
+      if (window.edyoucateTrack) {
+        window.edyoucateTrack.generateLead({
+          service: "counselling_enquiry",
+          studyMode: selectedMode,
+          branch: branchVal,
+          level: levelText,
+        });
+      }
+
+      if (successBox) {
+        successBox.innerHTML =
+          '<p class="font-bold text-emerald-900 text-xs">Enquiry received! Our counsellor will contact you shortly.</p>' +
+          '<p class="text-[11px] text-emerald-800 mt-1">Need immediate help? Call <a href="tel:08866230077" class="underline font-semibold">08866230077</a> or <a href="' +
+          waUrl +
+          '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">continue on WhatsApp</a>.</p>';
+        successBox.classList.remove("hidden");
+      }
+    } else {
+      lastSubmittedSignature = signature;
+      lastSubmittedAt = Date.now();
+
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+
+      if (window.edyoucateTrack) {
+        window.edyoucateTrack.bookCounselling("degree_finder_submit", {
+          study_mode: selectedMode,
+          branch: branchVal,
+        });
+        window.edyoucateTrack.whatsappClick({
+          location: "degree_finder_handoff",
+          branch: branchVal,
+          service: "counselling_enquiry",
+        });
+      }
+
+      if (successBox) {
+        successBox.innerHTML =
+          '<p class="font-bold text-emerald-900 text-xs">WhatsApp counselling handoff opened.</p>' +
+          '<p class="text-[11px] text-emerald-800 mt-1">If WhatsApp did not open, <a href="' +
+          waUrl +
+          '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">click here to open WhatsApp</a>, call <a href="tel:08866230077" class="underline font-semibold">08866230077</a>, or <button type="button" id="form-csv-download" class="underline font-semibold">save CSV copy</button>.</p>';
+        successBox.classList.remove("hidden");
+        const csvBtn = document.getElementById("form-csv-download");
+        if (csvBtn) {
+          csvBtn.addEventListener("click", () => {
+            downloadEnquiryCsv({
+              name: nameInput.value.trim(),
+              phone: waInput.value.trim(),
+              status: statusText,
+              branchLabel,
+              modeText,
+              levelText,
+              streamText,
+              courseText,
+            });
+          });
+        }
+      }
+    }
+  } catch (err) {
+    if (errorMsg) {
+      errorMsg.innerHTML =
+        'We could not submit your enquiry right now. Please call <a href="tel:08866230077" class="underline font-bold">08866230077</a>, email <a href="mailto:info@edyoucate.in" class="underline font-bold">info@edyoucate.in</a>, or <a href="' +
+        waUrl +
+        '" target="_blank" rel="noopener noreferrer" class="underline font-bold">message us on WhatsApp</a>.';
+      errorMsg.classList.remove("hidden");
+    }
+    if (window.edyoucateTrack) {
+      window.edyoucateTrack.formError("counselling_form", ["submission_network_error"]);
+    }
+  } finally {
+    isSubmitting = false;
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Find the Right Programme";
+    }
+  }
 }
 
-// Initialize on load
-selectMode("distance");
+document.addEventListener("DOMContentLoaded", () => {
+  const formEl = document.getElementById("counselling-form");
+  if (formEl) {
+    formEl.addEventListener("submit", submitNewCtaForm);
+    formEl.addEventListener(
+      "focusin",
+      () => {
+        if (window.edyoucateTrack) window.edyoucateTrack.formStart("counselling_form");
+      },
+      { once: true }
+    );
+  }
+  selectMode("distance");
+});

@@ -38,6 +38,9 @@
 .menu-gradient-span a:nth-child(9) {
   background: #990000;
 }
+.menu-gradient-span a:nth-child(10) {
+  background: #990000;
+}
 
 .menu-gradient-span a:hover {
   background: #990000;
@@ -294,4 +297,50 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-top: 0.25rem;
+}
+
+/* ===================== REVIEWS MARQUEE & ACCESSIBILITY ===================== */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-50% - 10px));
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@media (max-width: 768px) {
+  .animate-marquee {
+    animation: marquee 80s linear infinite;
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #E50000;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .animate-marquee,
+  .animate-pulse,
+  .animate-float-slow,
+  .animate-float-delayed {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }

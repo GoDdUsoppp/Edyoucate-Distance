@@ -5,7 +5,7 @@
       "@type": "WebSite",
       "@id": "https://online.edyoucate.in/#website",
       "url": "https://online.edyoucate.in/",
-      "name": "edYOUcate | Online & Distance Education",
+      "name": "edYOUcate Online & Distance Education",
       "inLanguage": "en-IN",
       "publisher": {
         "@id": "https://www.edyoucate.in/#organization"
@@ -15,7 +15,7 @@
       "@type": "WebPage",
       "@id": "https://online.edyoucate.in/#webpage",
       "url": "https://online.edyoucate.in/",
-      "name": "Online & Distance Education Consultancy in Surat | edYOUcate",
+      "name": "Online & Distance Education in Surat | edYOUcate",
       "isPartOf": {
         "@id": "https://online.edyoucate.in/#website"
       },
@@ -28,16 +28,22 @@
       "@type": "Service",
       "@id": "https://online.edyoucate.in/#service",
       "name": "Online and Distance Education Admission Counselling",
-      "serviceType": "Online and distance university admission guidance",
+      "serviceType": "University admission guidance for UG and PG degree programmes",
       "description": "Counselling and admission guidance for learners exploring online and distance higher education programmes, including undergraduate and postgraduate options.",
       "url": "https://online.edyoucate.in/",
       "provider": {
         "@id": "https://www.edyoucate.in/#organization"
       },
-      "areaServed": {
-        "@type": "Place",
-        "name": "India"
-      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Surat"
+        },
+        {
+          "@type": "Place",
+          "name": "Kamrej"
+        }
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Higher Education Guidance Categories",
@@ -55,4 +61,3 @@
     }
   ]
 }
-

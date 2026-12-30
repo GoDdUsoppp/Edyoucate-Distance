@@ -2,6 +2,9 @@
 module.exports = {
   content: [
     "./index.html",
+    "./ug-programmes/**/*.html",
+    "./pg-programmes/**/*.html",
+    "./online-*/**/*.html",
     "./js/**/*.js"
   ],
   theme: {
@@ -15,11 +18,16 @@ module.exports = {
           light: "#F4F5F8",
           text: "#1A1A1A",
           muted: "#6B7280",
+          blue: "#0f172a",
+          gold: "#f59e0b",
+          green: "#10b981",
         },
       },
       fontFamily: {
         sans: ["Inter", "sans-serif"],
         poppins: ["Poppins", "sans-serif"],
+        heading: ["Outfit", "sans-serif"],
+        body: ["Inter", "sans-serif"],
       },
       animation: {
         "glow-spin": "glowSpin 10s linear infinite",

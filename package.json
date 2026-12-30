@@ -4,7 +4,9 @@
   "description": "The edYOUcate website is a modern, responsive landing page developed for **edYOUcate**, an online and distance education consultancy. The website is designed to provide prospective students with information about online degree programs, showcase partner universities, and generate admission enquiries through an intuitive user experience.",
   "main": "index.js",
   "scripts": {
-    "build": "tailwindcss -i ./css/input.css -o ./css/style.css",
+    "build": "tailwindcss -i ./css/input.css -o ./css/style.css --minify && node scripts/generate-sitemap.js",
+    "build:css": "tailwindcss -i ./css/input.css -o ./css/style.css --minify",
+    "build:sitemap": "node scripts/generate-sitemap.js",
     "watch": "tailwindcss -i ./css/input.css -o ./css/style.css --watch"
   },
   "repository": {

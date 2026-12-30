@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://online.edyoucate.in/sitemap.xml

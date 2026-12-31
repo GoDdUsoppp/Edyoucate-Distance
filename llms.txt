@@ -1,0 +1,39 @@
+# edYOUcate Online & Distance Education
+
+> Independent higher-education admission consultancy in Surat and Kamrej, Gujarat — not a degree-awarding university or statutory regulator.
+
+## Core Pages
+
+- [Online & Distance Education Guidance (Home)](https://online.edyoucate.in/): Overview of Online and Open & Distance Learning (ODL) UG/PG programmes, UGC-DEB verification steps, comparison tables, and counselling enquiry form.
+- [Undergraduate (UG) Programmes](https://online.edyoucate.in/ug-programmes/): Comparison of Online and ODL BBA, BCA, B.Com, and BA programmes.
+- [Postgraduate (PG) Programmes](https://online.edyoucate.in/pg-programmes/): Comparison of Online and ODL MBA, MCA, MA, and M.Com programmes.
+- [Privacy Policy & Terms of Use](https://online.edyoucate.in/privacy-policy/): Enquiry data handling, Consent Mode v2 cookie disclosures, and consultancy terms.
+
+## Individual Programme Guides
+
+- [Online & Distance MBA](https://online.edyoucate.in/online-mba/)
+- [Online & Distance MCA](https://online.edyoucate.in/online-mca/)
+- [Online & Distance BBA](https://online.edyoucate.in/online-bba/)
+- [Online & Distance BCA](https://online.edyoucate.in/online-bca/)
+- [Online & Distance B.Com](https://online.edyoucate.in/online-bcom/)
+- [Online & Distance BA](https://online.edyoucate.in/online-ba/)
+- [Online & Distance MA](https://online.edyoucate.in/online-ma/)
+- [Online & Distance M.Com](https://online.edyoucate.in/online-mcom/)
+
+## Official Verification Sources
+
+- **UGC-DEB Recognition Portal**: https://deb.ugc.ac.in/ — Always verify university entitlement, exact programme title, approved study mode (Online vs ODL), and valid academic session directly before applying.
+- **University Grants Commission (UGC)**: https://www.ugc.gov.in/
+
+## Sister Websites
+
+- **NIOS Open Schooling (Surat & Kamrej)**: https://www.edyoucate.in/
+- **Education & Career Guidance Blog**: https://blog.edyoucate.in/
+- **120-Question Education FAQ Hub**: https://blog.edyoucate.in/faqs.html
+
+## Offices & Contact
+
+- **Surat Head Office**: C-1 Purnima Society, Near Kotak House, Ghod Dod Road, Surat - 395007 (+91 8866230077)
+- **Kamrej Branch Office**: 441, 4th Floor Kashi Plaza, Kamrej Char Rasta, Kamrej, Surat - 394180 (+91 8866230088)
+- **Email**: info@edyoucate.in
+- **Operating Hours**: Monday - Saturday, 10:30 AM - 6:00 PM IST (Sunday Closed)

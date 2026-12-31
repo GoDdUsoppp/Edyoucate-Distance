@@ -61,6 +61,24 @@ const PROGRAMMES = [
         a: "No. edYOUcate is an independent education consultancy in Surat and Kamrej. Admission, examinations, and degree conferral are handled solely by the admitting university."
       }
     ],
+    answerSummary:
+      "Online and ODL MBA programmes are 2-year (4-semester) UGC-regulated postgraduate management degrees designed for graduates and working professionals who want to build business skills without leaving employment.",
+    learnerProfiles: [
+      "Working professionals seeking promotion or functional transitions into finance, marketing, HR, operations, or analytics.",
+      "Business owners and family-enterprise managers looking for structured accounting, strategy, and supply-chain frameworks.",
+      "Recent graduates preparing for corporate management roles without relocating for full-time campus classes."
+    ],
+    careerPathways: [
+      "Management trainee and functional roles in marketing, HR, finance, operations, or business analytics (subject to employer hiring criteria).",
+      "Entrepreneurial and family-business management leadership.",
+      "Eligibility to apply for doctoral research (PhD) or executive certifications where qualifying marks and entrance criteria are met."
+    ],
+    modeComparison: {
+      deliveryOnline: "Live & recorded LMS sessions, case discussions, and digital e-resources.",
+      deliveryOdl: "Printed/digital Self-Learning Materials (SLM) with scheduled counselling sessions.",
+      examOnline: "Online proctored or university-designated CBT examinations.",
+      examOdl: "In-person written examinations at authorised university exam centres."
+    },
     related: ["online-mca", "online-mcom", "online-bba"]
   },
   {
@@ -99,6 +117,10 @@ const PROGRAMMES = [
       {
         title: "How to Verify UGC-DEB Recognition Before Admission",
         url: "https://blog.edyoucate.in/verify-ugc-deb-recognition-online-degree.html"
+      },
+      {
+        title: "Online BCA Admission & Tech Degree Planning Guide",
+        url: "https://blog.edyoucate.in/online-bca-admission-india-guide.html"
       }
     ],
     faqs: [
@@ -111,6 +133,24 @@ const PROGRAMMES = [
         a: "Universities conduct practical and project evaluations through their online LMS, virtual lab environments, or designated assessment centres according to their academic regulations."
       }
     ],
+    answerSummary:
+      "Online and ODL MCA programmes are 2-year postgraduate computing degrees for BCA, B.Sc CS/IT, and eligible graduates (sometimes via a university bridge course) seeking software, cloud, database, or data skills alongside work.",
+    learnerProfiles: [
+      "BCA or B.Sc (CS/IT) graduates continuing postgraduate study while entering the software workforce.",
+      "Working IT support, testing, or operations staff formalising postgraduate credentials.",
+      "Non-CS graduates meeting university Mathematics or bridge-course criteria to move into computing."
+    ],
+    careerPathways: [
+      "Software engineering, full-stack web/app development, QA testing, and database administration tracks.",
+      "Cloud infrastructure, cybersecurity operations, and data analytics pathways (alongside portfolio projects).",
+      "Eligibility for higher research or teaching tests (e.g., UGC-NET / PhD) as permitted by recruiting norms."
+    ],
+    modeComparison: {
+      deliveryOnline: "LMS coding sessions, virtual labs, and recorded technical lectures.",
+      deliveryOdl: "Self-Learning Materials with study-centre practical counselling schedules.",
+      examOnline: "Online proctored / CBT theory exams plus virtual lab & project evaluations.",
+      examOdl: "Physical exam-centre written papers and designated practical evaluations."
+    },
     related: ["online-bca", "online-mba", "online-mcom"]
   },
   {
@@ -161,6 +201,24 @@ const PROGRAMMES = [
         a: "Under UGC (ODL Programmes and Online Programmes) Regulations, 2020, degrees awarded by recognised universities in conformity with UGC norms are treated as equivalent to conventional degrees, subject to admitting institution rules."
       }
     ],
+    answerSummary:
+      "Online and ODL BBA programmes are 3-year undergraduate management degrees open to 10+2 pass students and working youth seeking structured training in marketing, finance, HR, and business operations without daily campus attendance.",
+    learnerProfiles: [
+      "12th-pass students (CBSE, GSEB, ICSE, or NIOS) joining early work, internships, or family businesses.",
+      "Early-career sales, customer operations, or retail employees completing graduation alongside a job.",
+      "Future MBA or management-diploma aspirants building core undergraduate business foundations."
+    ],
+    careerPathways: [
+      "Entry-level roles across sales coordination, digital marketing support, HR operations, and business administration.",
+      "Preparation base for postgraduate programmes such as MBA, PGDM, or M.Com.",
+      "Graduate eligibility for competitive public-sector and banking examinations (subject to exam notifications)."
+    ],
+    modeComparison: {
+      deliveryOnline: "Interactive LMS classes, business case briefs, and recorded lectures.",
+      deliveryOdl: "Self-Learning Materials with optional weekend/scheduled academic counselling.",
+      examOnline: "Remote proctored or CBT semester examinations.",
+      examOdl: "In-person semester exams at university-authorised examination centres."
+    },
     related: ["online-bcom", "online-bca", "online-mba"]
   },
   {
@@ -193,6 +251,10 @@ const PROGRAMMES = [
     ],
     blogLinks: [
       {
+        title: "Online BCA Admission in India: Eligibility, Recognition and Career Planning",
+        url: "https://blog.edyoucate.in/online-bca-admission-india-guide.html"
+      },
+      {
         title: "Online Degree Courses in Surat: How to Choose",
         url: "https://blog.edyoucate.in/online-degree-courses-in-surat.html"
       },
@@ -211,6 +273,24 @@ const PROGRAMMES = [
         a: "Yes, provided the BCA is awarded by a university holding valid UGC-DEB recognition for that programme, mode, and academic session, and you satisfy the PG institution's admission criteria."
       }
     ],
+    answerSummary:
+      "Online and ODL BCA programmes are 3-year undergraduate computer application degrees for 10+2 pass learners focusing on programming, databases, web technologies, and software fundamentals without full-time campus attendance.",
+    learnerProfiles: [
+      "12th-pass students (Science, Commerce, or Arts where permitted by university rules) planning an IT degree.",
+      "Freelancers, coding learners, or tech-support staff formalising a computer-applications bachelor's degree.",
+      "Future MCA or M.Sc (CS/IT) candidates building formal computing foundations."
+    ],
+    careerPathways: [
+      "Junior programming, front-end/web development, QA testing, IT support, and database assistant roles.",
+      "Direct academic progression pathway toward MCA, M.Sc IT, or MBA programmes.",
+      "Graduate qualification for technical/general competitive examinations where recognised."
+    ],
+    modeComparison: {
+      deliveryOnline: "LMS programming modules, guided coding labs, and recorded lectures.",
+      deliveryOdl: "Self-Learning Materials and study-centre practical guidance.",
+      examOnline: "Proctored online / CBT exams alongside digital project & lab submissions.",
+      examOdl: "Exam-centre written theory exams and centre/university practical evaluations."
+    },
     related: ["online-mca", "online-bba", "online-bcom"]
   },
   {
@@ -261,6 +341,24 @@ const PROGRAMMES = [
         a: "Review semester tuition, one-time registration charges, examination fees, and official refund schedules directly in the admitting university's fee circular."
       }
     ],
+    answerSummary:
+      "Online and ODL B.Com programmes are 3-year undergraduate commerce degrees tailored to 10+2 pass students, accounting/finance staff, and CA/CS/CMA learners who need flexible study schedules.",
+    learnerProfiles: [
+      "CA, CS, and CMA aspirants completing undergraduate commerce study alongside articleship or exam prep.",
+      "Accounts executives, GST/taxation assistants, and textile/trading business learners in Surat and Kamrej.",
+      "Working youth seeking an affordable, flexible UGC-DEB recognised commerce graduation."
+    ],
+    careerPathways: [
+      "Accounts, GST/taxation support, banking operations, audit assistant, and corporate finance roles.",
+      "Progression toward M.Com, MBA (Finance), or professional accounting credentials.",
+      "Graduate eligibility for banking, SSC, UPSC, and state-level competitive examinations."
+    ],
+    modeComparison: {
+      deliveryOnline: "Digital accounting tutorials, recorded sessions, and LMS assessments.",
+      deliveryOdl: "Printed/digital commerce Self-Learning Materials with flexible study pacing.",
+      examOnline: "Online proctored / CBT semester examinations.",
+      examOdl: "In-person written exams at designated university exam centres."
+    },
     related: ["online-mcom", "online-bba", "online-ba"]
   },
   {
@@ -306,6 +404,24 @@ const PROGRAMMES = [
         a: "Degrees awarded by UGC-DEB recognised universities under UGC regulations are generally accepted as equivalent qualifications, subject to the specific recruiting authority's official notification."
       }
     ],
+    answerSummary:
+      "Online and ODL BA programmes are 3-year undergraduate humanities and social-science degrees for 10+2 pass students, competitive exam aspirants, and working learners wanting flexible subject study.",
+    learnerProfiles: [
+      "UPSC, GPSC, and public-service exam aspirants studying History, Political Science, Economics, or Public Administration.",
+      "Learners returning after a study gap or after completing Class 12 via open schooling (such as NIOS).",
+      "Working adults or homemakers seeking an undergraduate arts degree with minimal attendance barriers."
+    ],
+    careerPathways: [
+      "Graduate foundation for civil services, state PCS, banking, and other public examinations.",
+      "Further study routes including MA, MBA, LLB (subject to entrance rules), B.Ed (per NCTE norms), or Journalism.",
+      "Roles in content writing, administration, customer relations, and social-sector support."
+    ],
+    modeComparison: {
+      deliveryOnline: "Recorded/live humanities lectures, digital reading packs, and LMS quizzes.",
+      deliveryOdl: "Printed/digital Self-Learning Materials suited to self-paced reading.",
+      examOnline: "Online proctored or CBT written semester exams.",
+      examOdl: "Authorised exam-centre descriptive written term-end exams."
+    },
     related: ["online-ma", "online-bcom", "online-bba"]
   },
   {
@@ -351,6 +467,24 @@ const PROGRAMMES = [
         a: "Many universities permit graduates from any recognised stream to apply for MA subjects such as English, History, Political Science, or Public Administration, subject to the admitting university's eligibility rules."
       }
     ],
+    answerSummary:
+      "Online and ODL MA programmes are 2-year postgraduate humanities degrees for graduates looking to deepen subject mastery in English, Economics, History, Psychology, Sociology, or Political Science alongside work or competitive study.",
+    learnerProfiles: [
+      "Graduates (BA, B.Com, or B.Sc where permitted) targeting subject depth for teaching, research, or public exams.",
+      "School educators and working professionals upgrading to a recognised postgraduate qualification.",
+      "Learners shifting academic focus toward humanities, public administration, or communications."
+    ],
+    careerPathways: [
+      "Eligibility preparation toward UGC-NET, teaching careers (with required B.Ed/NET qualifications), or PhD admissions.",
+      "Roles in editorial/content work, policy research support, NGO coordination, and public administration.",
+      "Stronger subject grounding for state and national civil-service examinations."
+    ],
+    modeComparison: {
+      deliveryOnline: "Subject-matter LMS lectures, seminars, and digital reading libraries.",
+      deliveryOdl: "In-depth printed/digital Self-Learning Materials (SLM).",
+      examOnline: "Online proctored / CBT term-end assessments.",
+      examOdl: "Exam-centre term-end descriptive papers plus assignment submissions."
+    },
     related: ["online-ba", "online-mcom", "online-mba"]
   },
   {
@@ -396,6 +530,24 @@ const PROGRAMMES = [
         a: "M.Com concentrates on accounting, taxation, finance, and commerce theory, whereas MBA covers broader management functions including strategy, marketing, HR, operations, and finance."
       }
     ],
+    answerSummary:
+      "Online and ODL M.Com programmes are 2-year postgraduate commerce degrees built for B.Com, BBA, and finance-oriented graduates wanting advanced accounting, taxation, and financial management credentials alongside work.",
+    learnerProfiles: [
+      "B.Com and BBA graduates working in accounting, taxation, auditing, or banking offices.",
+      "Commerce educators and UGC-NET aspirants preparing for college lectureship or research eligibility.",
+      "Finance learners choosing specialised accounting depth over general MBA tuition costs."
+    ],
+    careerPathways: [
+      "Senior accounting, tax compliance, financial reporting, and banking advisory support roles.",
+      "Postgraduate eligibility toward UGC-NET (Commerce), M.Phil/PhD, or teaching pathways.",
+      "Complementary academic qualification alongside CA/CS/CMA progression."
+    ],
+    modeComparison: {
+      deliveryOnline: "LMS finance/taxation lectures, quantitative problem sets, and digital case notes.",
+      deliveryOdl: "Self-Learning Materials with assignment-based continuous evaluation.",
+      examOnline: "Online proctored / CBT semester examinations.",
+      examOdl: "Authorised exam-centre descriptive and numerical written papers."
+    },
     related: ["online-bcom", "online-mba", "online-ma"]
   }
 ];
@@ -409,6 +561,7 @@ function headCommon({ title, description, canonical, jsonLd }) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${title}</title>
   <meta name="description" content="${description}" />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="${canonical}" />
 
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -631,6 +784,14 @@ function footerCommon() {
 
 function buildProgrammePage(p) {
   const canonical = `https://online.edyoucate.in/${p.slug}/`;
+  const faqEntities = p.faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: f.a
+    }
+  }));
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -639,9 +800,18 @@ function buildProgrammePage(p) {
         "@id": `${canonical}#webpage`,
         url: canonical,
         name: p.title,
+        datePublished: "2026-01-15",
+        dateModified: "2026-12-31",
         isPartOf: { "@id": "https://online.edyoucate.in/#website" },
         about: { "@id": `${canonical}#service` },
+        mainEntity: { "@id": `${canonical}#service` },
+        reviewedBy: { "@id": "https://www.edyoucate.in/#organization" },
         breadcrumb: { "@id": `${canonical}#breadcrumb` },
+        relatedLink: [
+          "https://blog.edyoucate.in/faqs.html",
+          "https://deb.ugc.ac.in/",
+          ...(p.level === "UG" ? ["https://www.edyoucate.in/nios-class-12-admission/"] : [])
+        ],
         inLanguage: "en-IN"
       },
       {
@@ -665,6 +835,14 @@ function buildProgrammePage(p) {
           { "@type": "ListItem", position: 2, name: p.levelLabel, item: `https://online.edyoucate.in${p.levelUrl}` },
           { "@type": "ListItem", position: 3, name: p.shortName, item: canonical }
         ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${canonical}#faq`,
+        url: `${canonical}#programme-faqs`,
+        isPartOf: { "@id": `${canonical}#webpage` },
+        inLanguage: "en-IN",
+        mainEntity: faqEntities
       }
     ]
   };
@@ -691,6 +869,21 @@ function buildProgrammePage(p) {
       </div>`
     )
     .join("\n");
+
+  const learnerProfilesHtml = p.learnerProfiles
+    .map((item) => `<li>${item}</li>`)
+    .join("\n");
+
+  const careerPathwaysHtml = p.careerPathways
+    .map((item) => `<li>${item}</li>`)
+    .join("\n");
+
+  const niosBridgeCallout =
+    p.level === "UG"
+      ? `<div class="mt-6 bg-amber-50 border border-amber-200 rounded-2xl p-4 text-xs text-amber-950 leading-relaxed">
+          <strong>Need to complete Class 12 (10+2) first?</strong> Learners who have not yet passed Class 12 can explore <a href="https://www.edyoucate.in/nios-class-12-admission/" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline">NIOS Class 12 Admission Guidance</a> before applying for ${p.shortName}.
+        </div>`
+      : "";
 
   const blogLinksHtml = p.blogLinks
     .map(
@@ -744,8 +937,11 @@ ${navbarCommon()}
         <h1 class="font-poppins text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">
           ${p.h1}
         </h1>
-        <p class="text-white/85 text-base lg:text-lg max-w-3xl leading-relaxed mb-7">
+        <p class="text-white/85 text-base lg:text-lg max-w-3xl leading-relaxed mb-5">
           ${p.overview}
+        </p>
+        <p class="text-xs text-white/75 mb-7">
+          Prepared &amp; Reviewed by <strong>The edYOUcate Counselling &amp; Editorial Team</strong> &bull; Last updated: <time datetime="2026-12-31">December 31, 2026</time> &bull; <a href="/privacy-policy/#terms" class="underline hover:text-white">Editorial Standards</a>
         </p>
 
         <div class="flex flex-wrap gap-3.5">
@@ -763,44 +959,116 @@ ${navbarCommon()}
       </div>
     </section>
 
-    <!-- Programme Facts Grid -->
-    <section class="py-14 px-4 sm:px-6 lg:px-8">
+    <!-- Answer-First Summary, Suitable Learner Profiles & Career Pathways -->
+    <section class="pt-12 pb-6 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
+        <h2 class="font-poppins text-2xl font-bold text-brand-dark mb-3">
+          What is ${p.shortName} and who should consider it?
+        </h2>
+        <p class="text-sm sm:text-base text-brand-text font-medium leading-relaxed mb-6">
+          ${p.answerSummary}
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-gray-200">
+          <div>
+            <h3 class="font-poppins text-base font-bold text-brand-dark mb-2.5">Suitable Learner Profiles</h3>
+            <ul class="list-disc pl-5 space-y-2 text-sm text-brand-muted leading-relaxed">
+              ${learnerProfilesHtml}
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-poppins text-base font-bold text-brand-dark mb-2.5">Potential Career &amp; Academic Pathways</h3>
+            <ul class="list-disc pl-5 space-y-2 text-sm text-brand-muted leading-relaxed">
+              ${careerPathwaysHtml}
+            </ul>
+            <p class="text-[11px] text-gray-500 mt-3">
+              Note: Employment outcomes, salary progression, and future admissions depend on individual performance, employer criteria, and admitting institution rules — never guaranteed by edYOUcate.
+            </p>
+          </div>
+        </div>
+        ${niosBridgeCallout}
+      </div>
+    </section>
+
+    <!-- Programme Facts Grid (Question-Based AEO Headings) -->
+    <section class="py-8 px-4 sm:px-6 lg:px-8">
       <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">General Eligibility Framework</h2>
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">What are the eligibility criteria for ${p.shortName}?</h2>
           <p class="text-sm text-brand-muted leading-relaxed">${p.eligibility}</p>
         </div>
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Course Duration</h2>
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">How long does ${p.shortName} take to complete?</h2>
           <p class="text-sm text-brand-muted leading-relaxed">${p.duration}</p>
         </div>
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Available Study Modes (Online &amp; ODL)</h2>
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Which study modes are available for ${p.shortName}?</h2>
           <p class="text-sm text-brand-muted leading-relaxed">${p.modes}</p>
         </div>
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Examinations &amp; Assessment</h2>
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">How are ${p.shortName} examinations and assessments conducted?</h2>
           <p class="text-sm text-brand-muted leading-relaxed">${p.assessments}</p>
         </div>
       </div>
     </section>
 
+    <!-- Online vs ODL Comparison Table for this Programme -->
+    <section class="py-6 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto bg-white rounded-3xl border border-gray-200 overflow-hidden">
+        <div class="p-6 sm:p-8 border-b border-gray-200">
+          <h2 class="font-poppins text-2xl font-bold text-brand-dark mb-2">
+            Online ${p.shortName} vs Distance (ODL) ${p.shortName}: How do they compare?
+          </h2>
+          <p class="text-sm text-brand-muted">
+            Both modes follow UGC (ODL Programmes and Online Programmes) Regulations, 2020 when offered by an entitled university, but differ in study delivery and exam format.
+          </p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-[#171731] text-white text-xs uppercase tracking-wider">
+                <th scope="col" class="p-4 font-bold">Aspect</th>
+                <th scope="col" class="p-4 font-bold">Online ${p.shortName}</th>
+                <th scope="col" class="p-4 font-bold">Distance (ODL) ${p.shortName}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 text-sm">
+              <tr>
+                <th scope="row" class="p-4 font-bold text-brand-dark bg-gray-50/70">Learning Delivery</th>
+                <td class="p-4 text-brand-muted">${p.modeComparison.deliveryOnline}</td>
+                <td class="p-4 text-brand-muted">${p.modeComparison.deliveryOdl}</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-4 font-bold text-brand-dark bg-gray-50/70">Examinations</th>
+                <td class="p-4 text-brand-muted">${p.modeComparison.examOnline}</td>
+                <td class="p-4 text-brand-muted">${p.modeComparison.examOdl}</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-4 font-bold text-brand-dark bg-gray-50/70">UGC-DEB Check</th>
+                <td class="p-4 text-brand-muted">Verify active <strong>Online</strong> entitlement on deb.ugc.ac.in.</td>
+                <td class="p-4 text-brand-muted">Verify active <strong>ODL</strong> recognition on deb.ugc.ac.in.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
     <!-- Awarding Institution, UGC-DEB Verification & Universities -->
-    <section class="py-12 px-4 sm:px-6 lg:px-8 bg-white border-y border-gray-200">
+    <section class="py-12 px-4 sm:px-6 lg:px-8 bg-white border-y border-gray-200 mt-6">
       <div class="max-w-6xl mx-auto">
         <div class="mb-8">
           <h2 class="font-poppins text-2xl sm:text-3xl font-bold text-brand-dark mb-3">
-            Awarding Institution &amp; UGC-DEB Verification
+            How do you verify the awarding institution and UGC-DEB recognition?
           </h2>
           <p class="text-sm text-brand-muted max-w-4xl leading-relaxed mb-4">
-            <strong>Important Consultancy Disclosure:</strong> edYOUcate is an independent admission consultancy in Surat and Kamrej — not a degree-awarding university or exclusive university partner. Your degree is awarded exclusively by the admitting university. Before enrolling in any ${p.shortName} programme, verify all four details on the official UGC-DEB portal (<a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline">https://deb.ugc.ac.in/</a>):
+            <strong>Important Consultancy Disclosure:</strong> edYOUcate is an independent admission consultancy in Surat and Kamrej — not a degree-awarding university or exclusive university partner. Your degree is awarded exclusively by the admitting university. Before enrolling in any ${p.shortName} programme, complete these four steps on <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-brand-red font-semibold underline">https://deb.ugc.ac.in/</a>:
           </p>
-          <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-semibold text-brand-dark mb-6">
+          <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-semibold text-brand-dark mb-6">
             <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">1. Recognised / Entitled University Name</li>
             <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">2. Exact ${p.shortName} Programme Title</li>
             <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">3. Approved Mode (Online vs ODL)</li>
             <li class="bg-[#F4F5F8] border border-gray-200 rounded-xl p-3">4. Valid Academic Session / Intake</li>
-          </ul>
+          </ol>
           <h3 class="font-poppins text-lg font-bold text-brand-dark mb-3">
             Sample Universities Commonly Compared for ${p.shortName}
           </h3>
@@ -811,21 +1079,27 @@ ${navbarCommon()}
       </div>
     </section>
 
-    <!-- Fees, Refund Policy & Official Sources -->
+    <!-- Fees, Total Cost Components, Refund Policy & Official Sources -->
     <section class="py-14 px-4 sm:px-6 lg:px-8">
       <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Fee Information &amp; Official Sources</h2>
-          <p class="text-sm text-brand-muted leading-relaxed mb-4">
-            Tuition fees, registration fees, and examination charges are set solely by each admitting university and vary by intake session and payment plan. edYOUcate does not publish unverified flat fee estimates; during counselling, we review the admitting university's current official fee circular with you line by line.
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">What makes up the total cost of ${p.shortName}?</h2>
+          <p class="text-sm text-brand-muted leading-relaxed mb-3">
+            Tuition fees, registration fees, and examination charges are set solely by each admitting university and vary by intake session and payment plan. Before paying, check all cost components in the university's official fee circular:
           </p>
+          <ul class="list-disc pl-5 space-y-1.5 text-sm text-brand-muted mb-4">
+            <li>Semester or annual tuition fee</li>
+            <li>One-time admission / registration processing charge (if applicable)</li>
+            <li>Per-semester examination or re-attempt charges</li>
+            <li>Optional printed SLM / LMS / convocation fees</li>
+          </ul>
           <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold uppercase tracking-wider text-brand-red underline inline-flex items-center gap-1">
             Official UGC-DEB Recognition Portal <i class="ti ti-external-link" aria-hidden="true"></i>
           </a>
         </div>
 
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200">
-          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">Refund Policy &amp; Regulatory Sources</h2>
+          <h2 class="font-poppins text-xl font-bold text-brand-dark mb-3">How do refunds and cancellations work?</h2>
           <p class="text-sm text-brand-muted leading-relaxed mb-4">
             Admission cancellations and fee refunds are governed by the admitting university's official refund rules and applicable University Grants Commission (UGC) fee-refund policy circulars. Always check the admitting university's official refund document before paying any fee.
           </p>
@@ -842,12 +1116,22 @@ ${navbarCommon()}
     </section>
 
     <!-- FAQs & Related Guides -->
-    <section class="py-12 px-4 sm:px-6 lg:px-8 bg-white border-t border-gray-200">
+    <section id="programme-faqs" class="py-12 px-4 sm:px-6 lg:px-8 bg-white border-t border-gray-200">
       <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
         <div class="lg:col-span-7">
           <h2 class="font-poppins text-2xl font-bold text-brand-dark mb-5">${p.shortName} FAQs</h2>
           <div class="flex flex-col gap-3">
             ${faqHtml}
+          </div>
+          <div class="mt-5 bg-[#F4F5F8] border border-gray-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p class="text-xs text-brand-muted">
+              Looking for more answers across online degrees, UGC recognition, or NIOS?
+            </p>
+            <a href="https://blog.edyoucate.in/faqs.html" target="_blank" rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center gap-1.5 text-xs font-bold text-brand-red underline">
+              <span>Browse 120-Question FAQ Hub</span>
+              <i class="ti ti-external-link text-xs" aria-hidden="true"></i>
+            </a>
           </div>
         </div>
         <div class="lg:col-span-5 flex flex-col gap-6">
@@ -881,9 +1165,16 @@ function buildListingPage({ slug, levelLabel, title, description, h1, intro, ite
         "@id": `${canonical}#webpage`,
         url: canonical,
         name: title,
+        datePublished: "2026-01-15",
+        dateModified: "2026-12-31",
         isPartOf: { "@id": "https://online.edyoucate.in/#website" },
         about: { "@id": `${canonical}#service` },
+        reviewedBy: { "@id": "https://www.edyoucate.in/#organization" },
         breadcrumb: { "@id": `${canonical}#breadcrumb` },
+        relatedLink: [
+          "https://blog.edyoucate.in/faqs.html",
+          "https://deb.ugc.ac.in/"
+        ],
         inLanguage: "en-IN"
       },
       {
@@ -943,7 +1234,10 @@ ${navbarCommon()}
           </ol>
         </nav>
         <h1 class="font-poppins text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">${h1}</h1>
-        <p class="text-white/85 text-base lg:text-lg max-w-3xl leading-relaxed mb-6">${intro}</p>
+        <p class="text-white/85 text-base lg:text-lg max-w-3xl leading-relaxed mb-4">${intro}</p>
+        <p class="text-xs text-white/75 mb-6">
+          Prepared &amp; Reviewed by <strong>The edYOUcate Counselling &amp; Editorial Team</strong> &bull; Last updated: <time datetime="2026-12-31">December 31, 2026</time> &bull; <a href="/privacy-policy/#terms" class="underline hover:text-white">Editorial Standards</a>
+        </p>
         <div class="flex flex-wrap gap-3">
           <a href="/#faq-form"
             class="bg-[#E50000] hover:bg-[#C70000] text-white font-bold px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
